@@ -27,3 +27,4 @@
 | MathPath | mathpath | com.mathpathhq.app | Waiting for Review | 6797945912 |
 | SleepPath | sleeppath | com.sleeppathhq.app | Pre-release | — |
 | Gridwright Drawing Grid | gridwright | com.gridwrightapp.app | Prepare for Submission | 6826788209 |
+| Primed: Mini Paint Tracker | primed | com.primedhq.app | Available | 6785252582 |

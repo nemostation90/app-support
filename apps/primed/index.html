@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Primed — Support</title>
+  <meta name="description" content="Support, Privacy Policy, and Terms of Use for Primed: Mini Paint Tracker — the paint rack, project backlog, and recipe tracker for tabletop miniature painters.">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --p900: #3D2204;
+      --p800: #B25E05;
+      --p600: #D2730A;
+      --p500: #E89A3C;
+      --p100: #FBE9D2;
+      --p50:  #FFF7EC;
+      --white: #FFFFFF;
+      --gray200: #E5E7EB;
+      --gray400: #9CA3AF;
+      --gray600: #4B5563;
+      --gray800: #1F2937;
+      --text: #1C1F23;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(255,255,255,0.93);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--p100);
+    }
+    .nav-inner {
+      max-width: 860px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 58px; padding: 0 24px; gap: 16px;
+    }
+    .nav-brand { font-weight: 700; font-size: 17px; color: var(--p800); text-decoration: none; }
+    .nav-links { display: flex; gap: 20px; }
+    .nav-links a { font-size: 14px; font-weight: 500; color: var(--gray600); text-decoration: none; transition: color .15s; }
+    .nav-links a:hover { color: var(--p800); }
+
+    .hero {
+      background: linear-gradient(135deg, var(--p800), var(--p500));
+      color: var(--white);
+      text-align: center;
+      padding: 72px 24px 64px;
+    }
+    .hero-icon {
+      width: 88px; height: 88px; border-radius: 22px;
+      display: inline-flex; align-items: center; justify-content: center;
+      margin-bottom: 20px; object-fit: cover;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    }
+    .hero h1 { font-size: 32px; font-weight: 800; margin-bottom: 8px; }
+    .hero p { font-size: 17px; opacity: 0.90; max-width: 500px; margin: 0 auto; }
+
+    .section { max-width: 860px; margin: 0 auto; padding: 56px 24px 48px; }
+    .section + .section { border-top: 1px solid var(--gray200); }
+    .section h2 { font-size: 24px; font-weight: 700; margin-bottom: 20px; color: var(--p900); }
+    .section h3 { font-size: 17px; font-weight: 600; margin: 24px 0 8px; color: var(--gray800); }
+    .section p, .section li { font-size: 15px; color: var(--gray600); line-height: 1.7; }
+    .section ul { padding-left: 20px; margin: 8px 0 16px; }
+    .section li { margin-bottom: 6px; }
+    .section a { color: var(--p800); text-decoration: none; }
+    .section a:hover { text-decoration: underline; }
+
+    .contact-btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 12px 28px; border-radius: 12px;
+      background: var(--p800); color: var(--white);
+      font-weight: 600; font-size: 15px;
+      text-decoration: none; transition: background .15s;
+      margin-top: 12px;
+    }
+    .contact-btn:hover { background: var(--p900); text-decoration: none; }
+
+    .faq-item { margin-bottom: 16px; }
+    .faq-item strong { color: var(--gray800); font-size: 15px; }
+    .faq-item p { margin-top: 4px; }
+
+    footer {
+      text-align: center; padding: 32px 24px; font-size: 13px;
+      color: var(--gray400); border-top: 1px solid var(--gray200);
+    }
+
+    @media (max-width: 600px) {
+      .hero { padding: 48px 20px 40px; }
+      .hero h1 { font-size: 26px; }
+      .nav-links { gap: 14px; }
+      .nav-links a { font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="#" class="nav-brand">Primed</a>
+      <div class="nav-links">
+        <a href="#support">Support</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#terms">Terms</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <img class="hero-icon" src="icon.png" alt="Primed">
+    <h1>Primed: Mini Paint Tracker</h1>
+    <p>Your paint rack, your backlog, and your recipes — organized for tabletop miniature painters. Free to start.</p>
+    <p style="margin-top:18px;"><a href="https://apps.apple.com/app/id6785252582" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;background:#3D2204;color:#fff;padding:11px 18px;border-radius:14px;font-weight:800;text-decoration:none;"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>Download on the App Store</a></p>
+  </div>
+
+  <!-- SUPPORT -->
+  <div class="section" id="support">
+    <h2>Support</h2>
+    <p>Need help with Primed? Check the FAQ below or contact us directly.</p>
+
+    <a href="mailto:pals_green.1m@icloud.com?subject=Primed%20Support" class="contact-btn">✉ Contact Support</a>
+
+    <h3>Frequently Asked Questions</h3>
+
+    <div class="faq-item">
+      <strong>What does Primed do?</strong>
+      <p>Primed is an all-in-one manager for tabletop miniature painters. Track every paint you own with its status and color swatch, find cross-brand equivalents so you can paint with what you have, plan projects in a backlog ("Pile of Shame") that moves through a clear pipeline, build step-by-step painting recipes, generate a shopping list, time your painting sessions, and see your progress in stats.</p>
+    </div>
+
+    <div class="faq-item">
+      <strong>Do I need an account?</strong>
+      <p>No. Primed has no sign-in, no account, and no cloud sync. Your data is stored on your device.</p>
+    </div>
+
+    <div class="faq-item">
+      <strong>What is included in the free version?</strong>
+      <p>Free includes up to 25 projects, up to 50 owned paints, one army tag, and the core tools. The free version shows ads.</p>
+    </div>
+
+    <div class="faq-item">
+      <strong>What does the Lifetime Unlock include?</strong>
+      <p>A one-time purchase that removes ads and unlocks unlimited projects, unlimited paints, unlimited army tags, recipe export and sharing, and CSV export of your inventory and projects. There is no subscription.</p>
+    </div>
+
+    <div class="faq-item">
+      <strong>How do I restore a purchase?</strong>
+      <p>Go to Settings inside Primed (or the unlock screen) and tap "Restore Purchases". Your Lifetime Unlock will be restored on this device using your Apple ID.</p>
+    </div>
+
+    <div class="faq-item">
+      <strong>Why am I asked about tracking or consent?</strong>
+      <p>The free version uses Google AdMob ads. In some regions (the EEA, UK, and Switzerland) Google asks for your ad consent first. iOS then asks whether Primed may track your activity across apps. Your answer controls whether ads are personalized. You can change it later in iOS Settings → Privacy &amp; Security → Tracking, and in Primed's Settings under "Privacy choices" where it is shown.</p>
+    </div>
+
+    <div class="faq-item">
+      <strong>How do I export my data?</strong>
+      <p>With the Lifetime Unlock, open Settings → Export and choose "Export inventory (CSV)". The file is shared only where you send it, using the iOS share sheet.</p>
+    </div>
+
+    <div class="faq-item">
+      <strong>How do I delete my data?</strong>
+      <p>Your projects, photos, recipes, and paint inventory exist only on your device. Deleting the app removes all of them.</p>
+    </div>
+  </div>
+
+  <!-- PRIVACY POLICY -->
+  <div class="section" id="privacy">
+    <h2>Privacy Policy</h2>
+    <p><em>Last updated: December 2026</em></p>
+
+    <h3>1. Summary</h3>
+    <p>Primed stores your painting data on your device. We do not run servers that collect your personal data, and Primed has no account system. The free version shows Google AdMob ads. Purchases are handled by Apple.</p>
+
+    <h3>2. Information Stored on Your Device</h3>
+    <p>Primed keeps the following only on your device, using Apple's SwiftData framework and the app's own storage: your paint inventory, projects (including their status, faction tags, and notes), painting sessions, recipes and their steps, shopping list entries, and any photos you add to a project. Photos are saved as copies inside the app's private storage. Small preferences, such as the daily reminder time and your chosen language, are stored on your device as well.</p>
+    <p>None of this is uploaded to us or to any cloud service operated by us.</p>
+
+    <h3>3. Photos and Camera</h3>
+    <p>When you add a photo to a project, you choose it with Apple's photo picker. Primed does not use your camera and does not browse your photo library in the background. Only the photos you select are read.</p>
+
+    <h3>4. Notifications</h3>
+    <p>If you turn on the daily painting reminder, Primed schedules a local notification on your device at the time you choose. No notification data is sent to a server.</p>
+
+    <h3>5. Advertising (Free Version)</h3>
+    <p>The free version of Primed uses Google AdMob to show banner, interstitial, and App Open ads. Ads are not shown after you unlock Primed with the Lifetime Unlock.</p>
+    <ul>
+      <li><strong>Consent (EEA, UK, Switzerland):</strong> where required by law, Google's consent form (Google User Messaging Platform) is shown before any ad is requested. Your answer is stored by Google's consent SDK on your device. You can change it in Primed's Settings under "Privacy choices".</li>
+      <li><strong>App Tracking Transparency:</strong> after consent, iOS asks whether Primed may track your activity across other companies' apps and websites. If you allow it, Google AdMob may use your device's advertising identifier (IDFA) to show personalized ads. If you do not allow it, Primed requests non-personalized ads only.</li>
+      <li><strong>What Google may collect:</strong> Google AdMob may collect device identifiers, advertising data, and information about how ads are shown and interacted with, for advertising, measurement, and fraud prevention. Even with tracking declined, Google may still collect limited information needed to deliver and measure ads. Google's handling is described in its privacy policy at policies.google.com/privacy.</li>
+      <li><strong>Ad content:</strong> Primed requests ads rated for a general audience.</li>
+    </ul>
+    <p>You can change the tracking choice at any time in iOS Settings → Privacy &amp; Security → Tracking.</p>
+
+    <h3>6. Purchases</h3>
+    <p>Primed uses Apple's StoreKit for the one-time Lifetime Unlock. Payment is processed entirely by Apple through your Apple ID. Primed receives only the verified record of your purchase on your device, so it can keep the unlock active. We never see or store your payment details.</p>
+
+    <h3>7. Sharing and Export</h3>
+    <p>Sharing a recipe, sharing your stats summary, or exporting a CSV file uses the iOS share sheet. The content leaves your device only when you choose to send it to someone or to an app.</p>
+
+    <h3>8. Feedback</h3>
+    <p>If you tap "Send Feedback" in Settings, your mail app opens with a message addressed to us. We receive only what you choose to write.</p>
+
+    <h3>9. Third-Party Services</h3>
+    <ul>
+      <li><strong>Google AdMob</strong> (with Google's consent SDK): advertising in the free version. Subject to Google's privacy policy.</li>
+      <li><strong>Apple (App Store and StoreKit)</strong>: purchases and restores. Subject to Apple's privacy policy.</li>
+    </ul>
+    <p>Primed does not include analytics, crash-reporting, or social-login SDKs.</p>
+
+    <h3>10. Data We Do NOT Collect</h3>
+    <p>We do not collect your name, email address, phone number, location, contacts, health data, or payment details, and we do not operate an account system. We do not sell data and we do not track you across other companies' apps ourselves. The only tracking that can occur is the optional advertising tracking described in section 5.</p>
+
+    <h3>11. Data Retention</h3>
+    <p>Your data stays on your device until you delete it in the app or delete the app. Google retains advertising data under its own policies.</p>
+
+    <h3>12. Children's Privacy</h3>
+    <p>Primed is a general-audience hobby app and is not directed at children under 13. We do not knowingly collect personal data from children.</p>
+
+    <h3>13. Your Rights</h3>
+    <p>Because your painting data lives on your device, you control it directly: edit or delete it in the app, or delete the app to remove it. Under GDPR and CCPA you may request access, correction, or deletion of personal data we hold. For advertising data, you can manage consent and tracking as described in section 5 and contact Google directly.</p>
+
+    <h3>14. Changes to This Policy</h3>
+    <p>We may update this privacy policy from time to time. The "Last updated" date will change when we do. Continued use of Primed after changes means you accept the updated policy.</p>
+
+    <h3>15. Contact</h3>
+    <p>For privacy questions, contact us at <a href="mailto:pals_green.1m@icloud.com?subject=Primed%20Privacy">pals_green.1m@icloud.com</a></p>
+  </div>
+
+  <!-- TERMS OF USE -->
+  <div class="section" id="terms">
+    <h2>Terms of Use</h2>
+    <p><em>Last updated: December 2026</em></p>
+
+    <h3>1. Acceptance of Terms</h3>
+    <p>By downloading and using Primed, you agree to these Terms of Use. If you do not agree, please do not use the app.</p>
+
+    <h3>2. Description of Service</h3>
+    <p>Primed is a tracking tool for tabletop miniature painting. It helps you record paints, projects, recipes, shopping lists, and painting sessions, and shows statistics about them. Paint matches and reference information are provided for convenience and may not match the exact color or formulation of any product.</p>
+
+    <h3>3. Free Version and Lifetime Unlock</h3>
+    <p>Primed is free to download and includes limits and advertising. The Lifetime Unlock is a one-time, non-consumable purchase that removes advertising and lifts the limits. It is not a subscription and does not renew. Prices are shown in the App Store and may vary by region.</p>
+
+    <h3>4. Purchases and Refunds</h3>
+    <ul>
+      <li>Payment is charged to your Apple ID account at confirmation of purchase</li>
+      <li>Refunds are handled by Apple under its own policies</li>
+      <li>You can restore a previous purchase at no charge using "Restore Purchases"</li>
+    </ul>
+
+    <h3>5. Your Content</h3>
+    <p>You own the projects, notes, photos, recipes, and inventory you enter into Primed. Because they are stored on your device, you are responsible for keeping backups of anything important.</p>
+
+    <h3>6. Acceptable Use</h3>
+    <p>You agree to use Primed only for its intended purpose. You may not reverse-engineer, decompile, or attempt to extract the source code of the app, or interfere with the advertising or purchase systems.</p>
+
+    <h3>7. Disclaimer of Warranties</h3>
+    <p>Primed is provided "as is" without warranty of any kind. We do not guarantee that the app will be uninterrupted or error-free, or that paint matches, statistics, or reminders will be accurate or complete.</p>
+
+    <h3>8. Limitation of Liability</h3>
+    <p>To the fullest extent permitted by law, Primed and its developers are not liable for any indirect, incidental, or consequential damages arising from your use of the app, including loss of data stored on your device.</p>
+
+    <h3>9. Apple Terms</h3>
+    <p>Your use of Primed is also subject to Apple's Standard End User License Agreement for apps distributed through the App Store. Apple is not responsible for Primed or its support, and it has no warranty obligation for the app.</p>
+
+    <h3>10. Changes to Terms</h3>
+    <p>We may update these terms from time to time. Continued use of the app after changes means you accept the new terms.</p>
+
+    <h3>11. Contact</h3>
+    <p>For questions about these terms, contact us at <a href="mailto:pals_green.1m@icloud.com?subject=Primed%20Terms">pals_green.1m@icloud.com</a></p>
+  </div>
+
+  <footer>
+    &copy; 2026 Primed. All rights reserved.
+  </footer>
+
+</body>
+</html>
