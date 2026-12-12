@@ -28,3 +28,4 @@
 | SleepPath | sleeppath | com.sleeppathhq.app | Pre-release | — |
 | Gridwright Drawing Grid | gridwright | com.gridwrightapp.app | Prepare for Submission | 6826788209 |
 | Primed: Mini Paint Tracker | primed | com.primedhq.app | Available | 6785252582 |
+| Mendwick: Coding Adventure | mendwick | com.mendwickhq.app | Pre-release | 6843361227 |
