@@ -1,0 +1,15 @@
+{
+  "_comment": "Ad unit IDs for Nemo's iOS apps, keyed by bundle id. Apps read this file in the background and use it from their NEXT launch. Per app: enabled (false = no ads at all), units.banner / interstitial / appOpen / rewarded = an ad unit ID 'ca-app-pub-<16 digits>/<10 digits>' of the app's own AdMob publisher, \"off\" = don't show that format, null or missing = the ID built into the app. Optional minBuild = only builds with that build number or higher use the entry. Apps refuse IDs of any other publisher, Google demo IDs and malformed IDs (that field falls back to the built-in ID). The AdMob APP ID cannot be changed here. Keep the file valid JSON (check with: python3 -m json.tool ads.json). See README.md in this folder.",
+  "schema": 1,
+  "updated": "2026-12-12",
+  "apps": {
+    "com.gridwrightapp.app": {
+      "enabled": true,
+      "units": {
+        "banner": "ca-app-pub-5016211312697811/5266432134",
+        "interstitial": "ca-app-pub-5016211312697811/7440782290",
+        "appOpen": "ca-app-pub-5016211312697811/3257994704"
+      }
+    }
+  }
+}
