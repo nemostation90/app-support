@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pagebinder: PDF Scan &amp; Sign — Support</title>
+  <meta name="description" content="Support, Privacy Policy, and Terms of Use for Pagebinder: PDF Scan &amp; Sign, a PDF tool for iPhone and iPad with no account, no ads and no tracking.">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --n950: #0F1E3A;
+      --n900: #1B3263;
+      --n700: #2A4A87;
+      --n500: #3F8C8C;
+      --n300: #BCD9D6;
+      --n100: #E3EEEC;
+      --n50:  #F2F7F6;
+      --accent: #3F8C8C;
+      --cream: #F8F4EA;
+      --white: #FFFFFF;
+      --gray100: #F3F4F6;
+      --gray400: #9CA3AF;
+      --gray600: #4B5563;
+      --text: #14213D;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(255,255,255,0.93);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--n100);
+    }
+    .nav-inner {
+      max-width: 860px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 58px; padding: 0 24px; gap: 16px;
+    }
+    .nav-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--n900); }
+    .nav-brand img { width: 30px; height: 30px; border-radius: 8px; }
+    .nav-brand span { font-size: 15px; font-weight: 700; letter-spacing: -0.2px; }
+    .nav-links { display: flex; gap: 2px; list-style: none; }
+    .nav-links a {
+      display: block; padding: 6px 13px; border-radius: 20px;
+      font-size: 13.5px; font-weight: 500; color: var(--gray600);
+      text-decoration: none; transition: all 0.18s;
+    }
+    .nav-links a:hover, .nav-links a.active { color: var(--n900); background: var(--n100); }
+
+    .hero {
+      background: linear-gradient(160deg, #1B3263 0%, #2A5A86 55%, #3F8C8C 100%);
+      padding: 72px 24px 80px; text-align: center;
+      position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse at 15% 60%, rgba(255,255,255,0.12) 0%, transparent 55%),
+        radial-gradient(ellipse at 85% 20%, rgba(248,244,234,0.18) 0%, transparent 50%);
+      pointer-events: none;
+    }
+    .hero-inner { position: relative; z-index: 1; }
+    .app-icon {
+      width: 100px; height: 100px; border-radius: 24px;
+      display: block; margin: 0 auto 22px; object-fit: cover;
+      box-shadow: 0 24px 64px rgba(0,0,0,0.4), 0 0 0 3px rgba(255,255,255,0.14);
+    }
+    .hero h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(30px, 5.5vw, 52px);
+      font-weight: 700; color: var(--white);
+      letter-spacing: -1.4px; line-height: 1.12; margin-bottom: 14px;
+    }
+    .hero-sub { font-size: 16px; color: rgba(255,255,255,0.92); max-width: 520px; margin: 0 auto 28px; line-height: 1.6; }
+    .store-pill {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2);
+      color: rgba(255,255,255,0.85);
+      padding: 9px 18px; border-radius: 24px;
+      font-size: 13px; font-weight: 500;
+    }
+
+    .features-strip { background: var(--n50); border-bottom: 1px solid var(--n100); padding: 28px 24px; }
+    .features-list { display: flex; gap: 10px; max-width: 860px; margin: 0 auto; flex-wrap: wrap; justify-content: center; }
+    .feature-chip {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--white); border: 1px solid var(--n300); border-radius: 20px;
+      padding: 7px 14px; font-size: 13px; font-weight: 500; color: var(--n700); white-space: nowrap;
+    }
+    .feature-chip::before { content: '●'; color: var(--accent); font-size: 9px; }
+
+    .content-wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+    .section { padding: 76px 0; border-bottom: 1px solid var(--n100); }
+    .section-tag {
+      display: inline-block; font-size: 10.5px; font-weight: 700;
+      letter-spacing: 2.2px; text-transform: uppercase;
+      color: var(--n500); background: var(--n50);
+      padding: 5px 12px; border-radius: 20px; margin-bottom: 14px;
+    }
+    .section h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(26px, 4vw, 38px);
+      font-weight: 700; color: var(--n900);
+      letter-spacing: -0.8px; line-height: 1.2; margin-bottom: 8px;
+    }
+    .section-lead { font-size: 16px; color: var(--gray600); line-height: 1.7; margin-bottom: 40px; }
+
+    .faq { display: flex; flex-direction: column; }
+    .faq-item { border-bottom: 1px solid var(--n100); }
+    .faq-item:first-child { border-top: 1px solid var(--n100); }
+    .faq-btn {
+      width: 100%; text-align: left; background: none; border: none;
+      padding: 20px 0; cursor: pointer;
+      display: flex; justify-content: space-between; align-items: center; gap: 16px;
+      font-size: 15.5px; font-weight: 600; color: var(--n900); font-family: inherit;
+    }
+    .faq-btn:hover { color: var(--n700); }
+    .faq-icon { flex-shrink: 0; width: 22px; height: 22px; display: flex; align-items: center; justify-content: center; color: var(--n500); transition: transform 0.25s ease; }
+    .faq-item.open .faq-icon { transform: rotate(180deg); }
+    .faq-body { max-height: 0; overflow: hidden; transition: max-height 0.35s ease; }
+    .faq-item.open .faq-body { max-height: 900px; }
+    .faq-body p, .faq-body li { font-size: 14.5px; color: var(--gray600); line-height: 1.75; }
+    .faq-body p { padding-bottom: 14px; }
+    .faq-body ul { padding: 0 0 16px 20px; }
+    .faq-body a { color: var(--n700); }
+
+    .contact-card {
+      margin-top: 52px;
+      background: linear-gradient(140deg, #1B3263 0%, #3F8C8C 100%);
+      border-radius: 28px; padding: 44px 40px; text-align: center;
+    }
+    .contact-card h3 { font-family: Georgia, "Times New Roman", serif; font-size: 22px; font-weight: 700; color: var(--white); margin-bottom: 8px; }
+    .contact-card p { font-size: 15px; color: rgba(255,255,255,0.9); margin-bottom: 26px; }
+    .contact-btn {
+      display: inline-block; background: var(--white); color: var(--n900);
+      padding: 12px 30px; border-radius: 25px; font-size: 15px; font-weight: 600;
+      text-decoration: none; box-shadow: 0 6px 24px rgba(0,0,0,0.22);
+    }
+
+    .legal-date { display: inline-block; font-size: 12.5px; color: var(--gray400); background: var(--gray100); padding: 4px 12px; border-radius: 12px; margin-bottom: 36px; }
+    .legal-block { margin-bottom: 32px; }
+    .legal-block h3 { font-size: 16px; font-weight: 700; color: var(--n900); margin-bottom: 10px; }
+    .legal-block p, .legal-block li { font-size: 14.5px; color: var(--gray600); line-height: 1.8; }
+    .legal-block p + p { margin-top: 10px; }
+    .legal-block ul { padding-left: 20px; margin-top: 8px; }
+    .legal-block a { color: var(--n700); }
+
+    footer { background: var(--n950); padding: 44px 24px; text-align: center; }
+    .footer-nav { display: flex; justify-content: center; gap: 6px; margin-bottom: 18px; flex-wrap: wrap; }
+    .footer-nav a { font-size: 13px; color: var(--n300); opacity: 0.75; text-decoration: none; padding: 4px 10px; }
+    .footer-nav a:hover { opacity: 1; }
+    .footer-copy { font-size: 12.5px; color: rgba(255,255,255,0.3); }
+    .footer-back { display: inline-block; margin-top: 12px; font-size: 12.5px; color: var(--n300); opacity: 0.6; text-decoration: none; }
+
+    @media (max-width: 640px) {
+      .nav-links { display: none; }
+      .hero { padding: 56px 20px 64px; }
+      .section { padding: 56px 0; }
+      .contact-card { padding: 32px 24px; }
+      .features-list { justify-content: flex-start; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="nav-brand">
+      <img src="icon.png" alt="">
+      <span>Pagebinder</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#support">Support</a></li>
+      <li><a href="#privacy">Privacy Policy</a></li>
+      <li><a href="#terms">Terms of Use</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <img class="app-icon" src="icon.png" alt="Pagebinder: PDF Scan &amp; Sign app icon">
+    <h1>Pagebinder: PDF Scan &amp; Sign</h1>
+    <p class="hero-sub">Everything you do with PDFs, on your iPhone and iPad: scan paper, organise pages, sign, fill forms, search scans, compress and convert. No account, no ads, no tracking.</p>
+    <span class="store-pill">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+      Coming soon to the App Store
+    </span>
+  </div>
+</header>
+
+<div class="features-strip">
+  <div class="features-list">
+    <span class="feature-chip">Scan to PDF</span>
+    <span class="feature-chip">Organise pages</span>
+    <span class="feature-chip">Sign &amp; fill forms</span>
+    <span class="feature-chip">Searchable text</span>
+    <span class="feature-chip">Compress &amp; password</span>
+    <span class="feature-chip">Convert files</span>
+    <span class="feature-chip">Reading view &amp; EPUB</span>
+    <span class="feature-chip">On-device summaries</span>
+    <span class="feature-chip">No account, ads or tracking</span>
+    <span class="feature-chip">One-time Pro, no subscription</span>
+  </div>
+</div>
+
+<section id="support">
+  <div class="content-wrap">
+    <div class="section">
+      <span class="section-tag">Help &amp; Support</span>
+      <h2>Frequently Asked Questions</h2>
+      <p class="section-lead">Answers to the questions we hear most about Pagebinder: PDF Scan &amp; Sign.</p>
+
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">What can Pagebinder do?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <ul>
+              <li>Scan paper with the camera and save it as a PDF.</li>
+              <li>Organise pages: delete, reorder, insert, rotate, split and merge.</li>
+              <li>Annotate a PDF, sign it and fill in forms.</li>
+              <li>Recognise text, so scans and photos become searchable and copyable.</li>
+              <li>Compress a PDF and protect it with a password.</li>
+              <li>Convert files to PDF and export a PDF to other formats.</li>
+              <li>Read in a view that reflows the PDF like an ebook, and convert between PDF and EPUB.</li>
+              <li>Summarize a document with Apple's on-device model, on supported devices.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">What is free and what is Pagebinder Pro?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>Pagebinder is free to use, with limits. <strong>Pagebinder Pro</strong> is one optional, one-time purchase. It is not a subscription, so nothing renews. The price shown in the app comes from the App Store for your country.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">I already bought Pagebinder Pro. How do I get it on another device?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>Sign in with the same Apple ID on that device, open Pagebinder, go to <strong>Settings</strong> and choose the restore option. Restoring does not charge you again.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">How do I ask for a refund?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>Apple handles refunds for App Store purchases. Make the request at <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>. If the purchase did not work as expected, write to us and we will help.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">Where are my documents stored?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>Wherever you keep them: on your device, or in your own iCloud Drive or another Files provider that you choose. Pagebinder processes documents on the device. We never receive your files. A cloud provider you pick is covered by that provider's own terms and privacy policy.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">Do I need an account?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>No. There is nothing to sign up for or sign in to.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">Why does the app ask for camera and photo access?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>The camera is used only when you scan a document. Photos are used only when you pick an image yourself. You can change either permission at any time in the iOS Settings app.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">Where does Summarize run, and is it always right?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>Summarize uses Apple's on-device model, so it is only offered on devices that support it. A summary can contain mistakes, so check anything important against the original document.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">Which languages does the app speak?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>English, German, Spanish, French, Italian, Portuguese (Brazil), Japanese, Vietnamese, Turkish, Indonesian and Korean.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">Does it run on both iPhone and iPad?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>Yes. Pagebinder is made for both iPhone and iPad.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <h3>Still need help?</h3>
+        <p>We usually reply within 24–48 hours.</p>
+        <a href="mailto:pals_green.1m@icloud.com?subject=Pagebinder%20Support" class="contact-btn">Email Support</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="privacy" style="background: var(--cream);">
+  <div class="content-wrap">
+    <div class="section">
+      <span class="section-tag">Legal</span>
+      <h2>Privacy Policy</h2>
+      <span class="legal-date">Last updated: December 2026</span>
+
+      <div class="legal-block">
+        <h3>In short</h3>
+        <p>Pagebinder: PDF Scan &amp; Sign does not collect data about you. It has no account, no ads, no tracking, no analytics and no third-party SDKs. The developer receives none of your documents or personal information.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Your documents</h3>
+        <p>Scanning, page editing, signing, text recognition, compression, password protection and conversion all happen on your device. Your documents stay where you keep them: on the device, or in your own iCloud Drive or other Files provider. Those services are run by their providers and are governed by the providers' own terms and privacy policies. The developer has no access to them.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Camera and photos</h3>
+        <p>The camera is used only to scan documents. The photo library is used only for images you choose to import. Neither is used in the background, and nothing taken or picked is sent to the developer.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Summarize</h3>
+        <p>The Summarize feature runs with Apple's on-device model on supported devices. The text is not sent to the developer. A summary can contain mistakes.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Data we collect</h3>
+        <p>None. We do not collect names, email addresses, locations, contacts, device or advertising identifiers, usage statistics or crash reports. The app contains no analytics and no third-party SDKs, and it does not track you across other companies' apps or websites.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Purchases</h3>
+        <p>Pagebinder Pro, the optional one-time purchase, is processed entirely by Apple through your Apple ID. The developer receives no payment details. Restoring a purchase in Settings asks Apple to confirm what your Apple ID already owns. Apple's handling of purchases is covered by <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Deleting your data</h3>
+        <p>We hold no data about you, so there is nothing to delete on our side. Documents you saved are removed by deleting them in the app or in the place where you stored them, such as Files or iCloud Drive.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Children</h3>
+        <p>Pagebinder is a general-purpose document tool and does not knowingly collect information from anyone, including children.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Changes to this policy</h3>
+        <p>If we change this policy in a material way, we will update this page and mention it in the App Store release notes.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Contact</h3>
+        <p>Questions about privacy? Email <a href="mailto:pals_green.1m@icloud.com">pals_green.1m@icloud.com</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="terms">
+  <div class="content-wrap">
+    <div class="section">
+      <span class="section-tag">Legal</span>
+      <h2>Terms of Use</h2>
+      <span class="legal-date">Last updated: December 2026</span>
+
+      <div class="legal-block">
+        <h3>Using Pagebinder</h3>
+        <p>Pagebinder: PDF Scan &amp; Sign lets you scan, edit, sign, convert and read documents. By using the app you agree to these terms.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Free use and Pagebinder Pro</h3>
+        <p>The app is free to use with limits. Pagebinder Pro is an optional one-time in-app purchase. It is not a subscription and does not renew. It is charged to your Apple ID and handled by Apple, and you can restore it from the app's Settings. Refunds are decided by Apple under its own rules.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Your documents</h3>
+        <p>You are responsible for the documents you create, sign and share, and for keeping copies. Files live on your device or with the storage provider you choose, under that provider's terms. We cannot recover a document that is deleted or lost. Make sure you have the right to scan, edit and sign the documents you use, and that a signature made in the app is acceptable for your purpose.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Summaries and recognised text</h3>
+        <p>Summaries made by Apple's on-device model, and text produced by recognition, can contain mistakes. Check them against the original before you rely on them.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Passwords</h3>
+        <p>If you add a password to a PDF, keep it safe. We cannot recover or reset it for you.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Acceptable use</h3>
+        <p>Do not copy, reverse engineer, resell or redistribute the app, use it for anything unlawful, or interfere with the App Store's purchase systems.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Intellectual property</h3>
+        <p>The app, its design, icon and text belong to the developer. Your own documents remain yours.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>No warranty</h3>
+        <p>The app is provided "as is" without warranties of any kind. To the extent permitted by law, we are not liable for any indirect or consequential damages, or for lost data, arising from use of the app.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Apple's standard terms</h3>
+        <p>Your use of the app is also governed by Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Licensed Application End User License Agreement (EULA)</a>. Apple is not responsible for the app or its content.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Changes</h3>
+        <p>We may update these terms. Continued use after an update means you accept the new terms.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Contact</h3>
+        <p>Questions? Email <a href="mailto:pals_green.1m@icloud.com">pals_green.1m@icloud.com</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-nav">
+    <a href="#support">Support</a>
+    <a href="#privacy">Privacy Policy</a>
+    <a href="#terms">Terms of Use</a>
+    <a href="mailto:pals_green.1m@icloud.com">pals_green.1m@icloud.com</a>
+  </div>
+  <p class="footer-copy">© 2026 Pagebinder. All rights reserved.</p>
+  <a href="../../" class="footer-back">← All apps</a>
+</footer>
+
+<script>
+  document.querySelectorAll('.faq-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(i => {
+        i.classList.remove('open');
+        i.querySelector('.faq-btn').setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(a => a.classList.remove('active'));
+        const active = document.querySelector(`.nav-links a[href="#${entry.target.id}"]`);
+        if (active) active.classList.add('active');
+      }
+    });
+  }, { rootMargin: '-40% 0px -55% 0px' });
+  sections.forEach(s => observer.observe(s));
+</script>
+
+</body>
+</html>
