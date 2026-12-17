@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pegloft: Cribbage Card Game — Support</title>
+  <meta name="description" content="Support, Privacy Policy, and Terms of Use for Pegloft: Cribbage Card Game, a cribbage game for iPhone and iPad that deals fair, with no account.">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --n950: #2A1810;
+      --n900: #3E2518;
+      --n700: #1F6F6B;
+      --n500: #1F6F6B;
+      --n300: #E9C98B;
+      --n100: #E4D9C4;
+      --n50:  #FBF6EA;
+      --accent: #C8963E;
+      --cream: #F6EFE2;
+      --white: #FFFFFF;
+      --gray100: #F3F4F6;
+      --gray400: #9CA3AF;
+      --gray600: #4B5563;
+      --text: #1D1A17;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(255,255,255,0.93);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--n100);
+    }
+    .nav-inner {
+      max-width: 860px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 58px; padding: 0 24px; gap: 16px;
+    }
+    .nav-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--n900); }
+    .nav-brand img { width: 30px; height: 30px; border-radius: 8px; }
+    .nav-brand span { font-size: 15px; font-weight: 700; letter-spacing: -0.2px; }
+    .nav-links { display: flex; gap: 2px; list-style: none; }
+    .nav-links a {
+      display: block; padding: 6px 13px; border-radius: 20px;
+      font-size: 13.5px; font-weight: 500; color: var(--gray600);
+      text-decoration: none; transition: all 0.18s;
+    }
+    .nav-links a:hover, .nav-links a.active { color: var(--n900); background: var(--n100); }
+
+    .hero {
+      background: linear-gradient(160deg, #3E2518 0%, #5B3A29 55%, #1F6F6B 100%);
+      padding: 72px 24px 80px; text-align: center;
+      position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse at 15% 60%, rgba(255,255,255,0.12) 0%, transparent 55%),
+        radial-gradient(ellipse at 85% 20%, rgba(224,179,95,0.22) 0%, transparent 50%);
+      pointer-events: none;
+    }
+    .hero-inner { position: relative; z-index: 1; }
+    .app-icon {
+      width: 100px; height: 100px; border-radius: 24px;
+      display: block; margin: 0 auto 22px; object-fit: cover;
+      box-shadow: 0 24px 64px rgba(0,0,0,0.4), 0 0 0 3px rgba(255,255,255,0.14);
+    }
+    .hero h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(30px, 5.5vw, 52px);
+      font-weight: 700; color: var(--white);
+      letter-spacing: -1.4px; line-height: 1.12; margin-bottom: 14px;
+    }
+    .hero-sub { font-size: 16px; color: rgba(255,255,255,0.92); max-width: 520px; margin: 0 auto 28px; line-height: 1.6; }
+    .store-pill {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2);
+      color: rgba(255,255,255,0.85);
+      padding: 9px 18px; border-radius: 24px;
+      font-size: 13px; font-weight: 500;
+    }
+
+    .features-strip { background: var(--n50); border-bottom: 1px solid var(--n100); padding: 28px 24px; }
+    .features-list { display: flex; gap: 10px; max-width: 860px; margin: 0 auto; flex-wrap: wrap; justify-content: center; }
+    .feature-chip {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--white); border: 1px solid var(--n300); border-radius: 20px;
+      padding: 7px 14px; font-size: 13px; font-weight: 500; color: var(--n700); white-space: nowrap;
+    }
+    .feature-chip::before { content: '●'; color: var(--accent); font-size: 9px; }
+
+    .content-wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+    .section { padding: 76px 0; border-bottom: 1px solid var(--n100); }
+    .section-tag {
+      display: inline-block; font-size: 10.5px; font-weight: 700;
+      letter-spacing: 2.2px; text-transform: uppercase;
+      color: var(--n500); background: var(--n50);
+      padding: 5px 12px; border-radius: 20px; margin-bottom: 14px;
+    }
+    .section h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(26px, 4vw, 38px);
+      font-weight: 700; color: var(--n900);
+      letter-spacing: -0.8px; line-height: 1.2; margin-bottom: 8px;
+    }
+    .section-lead { font-size: 16px; color: var(--gray600); line-height: 1.7; margin-bottom: 40px; }
+
+    .faq { display: flex; flex-direction: column; }
+    .faq-item { border-bottom: 1px solid var(--n100); }
+    .faq-item:first-child { border-top: 1px solid var(--n100); }
+    .faq-btn {
+      width: 100%; text-align: left; background: none; border: none;
+      padding: 20px 0; cursor: pointer;
+      display: flex; justify-content: space-between; align-items: center; gap: 16px;
+      font-size: 15.5px; font-weight: 600; color: var(--n900); font-family: inherit;
+    }
+    .faq-btn:hover { color: var(--n700); }
+    .faq-icon { flex-shrink: 0; width: 22px; height: 22px; display: flex; align-items: center; justify-content: center; color: var(--n500); transition: transform 0.25s ease; }
+    .faq-item.open .faq-icon { transform: rotate(180deg); }
+    .faq-body { max-height: 0; overflow: hidden; transition: max-height 0.35s ease; }
+    .faq-item.open .faq-body { max-height: 900px; }
+    .faq-body p, .faq-body li { font-size: 14.5px; color: var(--gray600); line-height: 1.75; }
+    .faq-body p { padding-bottom: 14px; }
+    .faq-body ul { padding: 0 0 16px 20px; }
+    .faq-body a { color: var(--n700); }
+
+    .contact-card {
+      margin-top: 52px;
+      background: linear-gradient(140deg, #3E2518 0%, #1F6F6B 100%);
+      border-radius: 28px; padding: 44px 40px; text-align: center;
+    }
+    .contact-card h3 { font-family: Georgia, "Times New Roman", serif; font-size: 22px; font-weight: 700; color: var(--white); margin-bottom: 8px; }
+    .contact-card p { font-size: 15px; color: rgba(255,255,255,0.9); margin-bottom: 26px; }
+    .contact-btn {
+      display: inline-block; background: var(--white); color: var(--n900);
+      padding: 12px 30px; border-radius: 25px; font-size: 15px; font-weight: 600;
+      text-decoration: none; box-shadow: 0 6px 24px rgba(0,0,0,0.22);
+    }
+
+    .legal-date { display: inline-block; font-size: 12.5px; color: var(--gray400); background: var(--gray100); padding: 4px 12px; border-radius: 12px; margin-bottom: 36px; }
+    .legal-block { margin-bottom: 32px; }
+    .legal-block h3 { font-size: 16px; font-weight: 700; color: var(--n900); margin-bottom: 10px; }
+    .legal-block p, .legal-block li { font-size: 14.5px; color: var(--gray600); line-height: 1.8; }
+    .legal-block p + p { margin-top: 10px; }
+    .legal-block ul { padding-left: 20px; margin-top: 8px; }
+    .legal-block a { color: var(--n700); }
+
+    .faq-item.tall.open .faq-body { max-height: 6000px; }
+    .faq-body h4 { font-size: 14.5px; color: var(--n900); margin: 6px 0 8px; }
+    .faq-body table { width: 100%; border-collapse: collapse; margin: 4px 0 16px; font-size: 13.5px; }
+    .faq-body th, .faq-body td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--n100); vertical-align: top; color: var(--gray600); }
+    .faq-body th { color: var(--n900); }
+    .faq-body code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12.5px; background: var(--n50); padding: 1px 5px; border-radius: 4px; word-break: break-all; }
+    .faq-body pre { background: var(--n50); border: 1px solid var(--n100); border-radius: 10px; padding: 14px 16px; overflow-x: auto; margin: 0 0 16px; }
+    .faq-body pre code { background: none; padding: 0; word-break: normal; font-size: 12.5px; line-height: 1.6; color: var(--text); }
+    .table-wrap { overflow-x: auto; }
+
+    footer { background: var(--n950); padding: 44px 24px; text-align: center; }
+    .footer-nav { display: flex; justify-content: center; gap: 6px; margin-bottom: 18px; flex-wrap: wrap; }
+    .footer-nav a { font-size: 13px; color: var(--n300); opacity: 0.75; text-decoration: none; padding: 4px 10px; }
+    .footer-nav a:hover { opacity: 1; }
+    .footer-copy { font-size: 12.5px; color: rgba(255,255,255,0.3); }
+    .footer-back { display: inline-block; margin-top: 12px; font-size: 12.5px; color: var(--n300); opacity: 0.6; text-decoration: none; }
+
+    @media (max-width: 640px) {
+      .nav-links { display: none; }
+      .hero { padding: 56px 20px 64px; }
+      .section { padding: 56px 0; }
+      .contact-card { padding: 32px 24px; }
+      .features-list { justify-content: flex-start; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="nav-brand">
+      <img src="icon.png" alt="">
+      <span>Pegloft</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#support">Support</a></li>
+      <li><a href="#privacy">Privacy Policy</a></li>
+      <li><a href="#terms">Terms of Use</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <img class="app-icon" src="icon.png" alt="Pegloft: Cribbage Card Game app icon">
+    <h1>Pegloft: Cribbage Card Game</h1>
+    <p class="hero-sub">Cribbage that deals fair. Every hand is sealed before you see a card, and you can check it afterwards. Play the computer, share one device with a friend, or take on the Daily Deal.</p>
+    <span class="store-pill">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+      Coming soon to the App Store
+    </span>
+  </div>
+</header>
+
+<div class="features-strip">
+  <div class="features-list">
+    <span class="feature-chip">Cribbage vs the computer</span>
+    <span class="feature-chip">Pass &amp; Play</span>
+    <span class="feature-chip">Deal Seal: check every deal</span>
+    <span class="feature-chip">Daily Deal &amp; Streak Board</span>
+    <span class="feature-chip">Learn to count</span>
+    <span class="feature-chip">Tour of five venues</span>
+    <span class="feature-chip">Works offline</span>
+    <span class="feature-chip">No account</span>
+    <span class="feature-chip">Free, with ads you can remove</span>
+  </div>
+</div>
+
+<section id="support">
+  <div class="content-wrap">
+    <div class="section">
+      <span class="section-tag">Help &amp; Support</span>
+      <h2>Frequently Asked Questions</h2>
+      <p class="section-lead">Answers to the questions we hear most about Pegloft: Cribbage Card Game.</p>
+
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">How do I restore my purchases?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>Open Pegloft, go to the <strong>Shop</strong> tab and tap <strong>Restore purchases</strong> (bottom of the screen), or use <strong>Settings &gt; Support &gt; Restore purchases</strong>. Use the same Apple Account that made the purchase. Restoring does not charge you again.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">How do I remove the ads?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p><strong>Shop &gt; Remove ads</strong> (also in Settings). It is a one-time purchase that removes banners, between-game ads and app-open ads. Optional videos for bonus coins stay available if you want them.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">How often do ads appear?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>Never during a hand, and not in your first session. After that: a banner on menu screens; a full-screen ad at most once per two finished games (not before four finished games and a day of use); and an ad when the app opens, from your fourth launch (not in the first two days). Videos are shown only if you tap them.</p>
+          </div>
+        </div>
+        <div class="faq-item tall">
+          <button class="faq-btn" aria-expanded="false">Is the shuffle really fair? How do I check a deal myself?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>Before each hand, Pegloft shows a <strong>Deal Seal</strong>: a code fixed before you see a card (the chip shows its first four characters, such as <code>C5BA</code>). After the hand it reveals the seed behind the deal and shows that the cards match. The difficulty level is not part of the deal, so it cannot change your cards, and <strong>Same Cards</strong> replays a game with the same deal at any level.</p>
+            <p>A single-player game on your own device cannot prove anything against its developer. What the seal proves is that the deck was fixed before the deal. You can check this yourself with any SHA-256 tool.</p>
+            <h4>Rules for every step</h4>
+            <ul>
+              <li>Each input is plain text, typed exactly as shown: no spaces, no newline at the end, every hex string in lowercase. On a command line, <code>printf '%s' 'text' | shasum -a 256</code> hashes without a newline.</li>
+              <li>Each output is 64 hex characters (32 bytes; byte 0 is the first two characters).</li>
+              <li>Cards are numbered 0 to 51 by <code>suit &times; 13 + rank &minus; 1</code>. Suits: clubs 0, diamonds 1, hearts 2, spades 3. Ranks: A = 1, 2&ndash;10, J = 11, Q = 12, K = 13. So 0 = A&clubs;, 13 = A&diams;, 39 = A&spades;, 49 = J&spades;, 51 = K&spades;.</li>
+            </ul>
+            <h4>The formulas</h4>
+            <div class="table-wrap"><table>
+              <tr><th>Value</th><th>SHA-256 of</th></tr>
+              <tr><td>Game seed <code>G</code> (secret until the game ends)</td><td><code>pegloft-game-v1|&lt;32 random bytes as hex&gt;|&lt;cut entropy&gt;</code></td></tr>
+              <tr><td>Hand seed <code>S</code> for hand n (first hand n = 1)</td><td><code>pegloft-hand-v1|&lt;G&gt;|&lt;n&gt;</code></td></tr>
+              <tr><td>Daily Deal seed (the same for everyone)</td><td><code>pegloft-daily-v1|&lt;YYYY-MM-DD&gt;</code> (the Deal Day starts at 10:00 UTC)</td></tr>
+              <tr><td>Seed typed in &ldquo;Use a specific seed&rdquo;</td><td><code>pegloft-phrase-v1|&lt;text as typed&gt;</code></td></tr>
+              <tr><td><strong>Deal Seal</strong></td><td><code>pegloft-seal-v1|&lt;S&gt;</code></td></tr>
+              <tr><td>Byte stream block j (j = 0, 1, 2, &hellip;)</td><td><code>pegloft-deck-v1|&lt;S&gt;|&lt;j&gt;</code></td></tr>
+            </table></div>
+            <p>The <strong>byte stream</strong> is the 32 bytes of block 0, then the 32 bytes of block 1, and so on. To <strong>draw a number from 0 to n &minus; 1</strong>, take the next byte b. If b is at or above 256 &minus; (256 mod n), skip it and take the next byte; otherwise the number is b mod n.</p>
+            <p><strong>Shuffle</strong> (Fisher&ndash;Yates): write the cards 0 to 51 in a row. For n = 52, 51, &hellip;, 2: draw r from 0 to n &minus; 1, strike out the card r places from the start of the row (counting from 0) and put it next in the deck. The last card left goes to the bottom. The first card struck out is the top of the deck (position 0).</p>
+            <p><strong>Deal:</strong> the non-dealer gets deck positions 0, 2, 4, 6, 8 and 10; the dealer gets 1, 3, 5, 7, 9 and 11; positions 12&ndash;51 are the stock. <strong>Cut:</strong> the cutter lifts k cards (k from 4 to 36) and the starter is the card at deck position 12 + k. When the computer cuts, and in the Daily Deal, k = 4 + the next number from 0 to 32 drawn from the same stream right after the shuffle.</p>
+            <h4>Worked example: Daily Deal of 2026-11-25</h4>
+            <ul>
+              <li>Seed = SHA-256(<code>pegloft-daily-v1|2026-11-25</code>) = <code>6c0378e85ff825ffbbb599b7f168e3db8731b78ef9c8667edbd777b6d2517450</code></li>
+              <li>Seal = SHA-256(<code>pegloft-seal-v1|</code> + that seed) = <code>c5bad18cfc38fe41ccd3c430ac100817cbcafeed9ccb4aae3399c3cd72c4ff39</code>, so the chip reads <strong>C5BA</strong>.</li>
+              <li>Block 0 = SHA-256(<code>pegloft-deck-v1|&lt;seed&gt;|0</code>) starts <code>e76569bc&hellip;</code>, so the bytes are 231, 101, 105, 188, &hellip; The first draw (n = 52, limit 208) skips 231; 101 mod 52 = 49, so the top card is J&spades;. Next, 105 mod 51 = 3 gives 4&clubs;, then 188 mod 50 = 38 gives A&spades;.</li>
+              <li>The finished deal: non-dealer J&spades; A&spades; K&diams; Q&spades; 8&hearts; 8&diams;, dealer 4&clubs; 8&clubs; 7&spades; K&spades; J&clubs; 10&hearts;. The sealed cut is 30, so the starter is 10&diams;.</li>
+            </ul>
+            <h4>The same check as a script (Python)</h4>
+            <pre><code>import hashlib
+h = lambda t: hashlib.sha256(t.encode()).hexdigest()
+
+def deal(seed):                       # seed: 64 lowercase hex
+    def stream():
+        j = 0
+        while True:
+            yield from bytes.fromhex(h(f"pegloft-deck-v1|{seed}|{j}")); j += 1
+    bs = stream()
+    def draw(n):
+        while (b := next(bs)) &gt;= 256 - 256 % n: pass
+        return b % n
+    row, deck = list(range(52)), []
+    for n in range(52, 1, -1): deck.append(row.pop(draw(n)))
+    deck.append(row.pop())
+    return deck, 4 + draw(33)         # deck order, sealed cut
+
+seed = h("pegloft-daily-v1|2026-11-25")
+print(h(f"pegloft-seal-v1|{seed}")[:4].upper(), deal(seed))</code></pre>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">Does the computer cheat?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>No. It decides only from what a person at the table could see: its own cards, the discards it made, the starter, the cards played, the count and the score.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">Do I need an account or an internet connection?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>No account, ever. The whole game works offline. Ads, Game Center and iCloud sync need a connection.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">Can I use Pegloft on several devices?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>Yes. Progress (coins, unlocks, streak and stats) syncs between your devices through iCloud when iCloud is on. Purchases come back with <strong>Restore purchases</strong>. Game Center is optional.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">My coins went down, or I see a &ldquo;Refund adjustment&rdquo;.
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>If Apple refunds a coin pack, the coins it gave are taken from your balance, and if you already spent them, from your next earnings. Items you bought with coins stay yours. You can ask Apple for a refund at <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">How do I change my ad and consent choices?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p><strong>Settings &gt; Privacy options &amp; ads</strong> in the app. The iOS tracking permission is in iPhone <strong>Settings &gt; Privacy &amp; Security &gt; Tracking &gt; Pegloft</strong>.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">How do I report a bug or suggest something?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>Use <strong>Settings &gt; Support &gt; Send feedback</strong> in the app, or email us at the address below. Please include your iPhone or iPad model, the iOS version and what happened.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">Is this a gambling game?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>No. Pegloft is a card game with no real money, no betting and no prizes. Coins are only for cosmetics and Streak Savers, and there are no random rewards.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <h3>Still need help?</h3>
+        <p>Please say which iPhone or iPad you use, the iOS version and what happened. We usually reply within 24&ndash;48 hours.</p>
+        <a href="mailto:pals_green.1m@icloud.com?subject=Pegloft%20Support" class="contact-btn">Email Support</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="privacy" style="background: var(--cream);">
+  <div class="content-wrap">
+    <div class="section">
+      <span class="section-tag">Legal</span>
+      <h2>Privacy Policy</h2>
+      <span class="legal-date">Last updated: December 2026</span>
+
+      <div class="legal-block">
+        <h3>In short</h3>
+        <p>Pegloft is a cribbage card game. We do not run any server for the app, we do not ask you to create an account, and we do not sell your personal information. The app shows ads from Google AdMob, which is the only third party that receives data from the app for its own purposes (see below).</p>
+      </div>
+      <div class="legal-block">
+        <h3>What stays on your device</h3>
+        <p>Your games, settings, coins, unlocks, streak, statistics and achievement progress are stored on your device. If iCloud is on, a small copy of your progress is kept in your own iCloud key-value storage by Apple so your devices can match. We cannot read it.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Google AdMob (advertising)</h3>
+        <p>Pegloft shows ads from Google AdMob (Google LLC). AdMob can collect and use your device&rsquo;s advertising identifier (when you allow tracking), other device identifiers, your IP address and the approximate location it implies, information about how you interact with ads and the app, and diagnostic information such as crashes and performance. Google uses this to show and measure ads, prevent fraud and improve its services.</p><p>See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google&rsquo;s Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">how Google uses data from apps that use its services</a>.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Apple services</h3>
+        <p>Game Center (leaderboards and achievements), iCloud, StoreKit (purchases) and local notifications are provided by Apple under <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple&rsquo;s Privacy Policy</a>. We receive no payment details. If you allow notifications, reminders are scheduled on your device only.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Analytics</h3>
+        <p>Pegloft does not include an analytics service. We do not collect statistics about how you play.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Your choices and consent</h3>
+        <p>Where the law requires it (for example in the European Economic Area and the United Kingdom), Pegloft shows Google&rsquo;s consent form before any ad is requested. On iOS the app then explains and asks for permission to track through Apple&rsquo;s App Tracking Transparency prompt. If you decline tracking you still get ads, but they are not personalised with the advertising identifier, and you can play everything. If you decline consent where it is required, the app does not request ads.</p><p>You can change your choice at any time in <strong>Settings &gt; Privacy options &amp; ads</strong> in the app, and the tracking permission in iPhone <strong>Settings &gt; Privacy &amp; Security &gt; Tracking</strong>. You can also reset your advertising identifier in iPhone Settings. Google&rsquo;s ad personalisation controls are at <a href="https://myadcenter.google.com" target="_blank" rel="noopener">myadcenter.google.com</a>.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Data used to track you</h3>
+        <p>With your permission, AdMob can use your advertising identifier, interaction data, advertising data and approximate location to show you personalised ads and measure them across apps and websites of other companies.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Purchases</h3>
+        <p>Purchases are processed entirely by Apple through your Apple Account. The developer receives no payment details. Restoring purchases asks Apple to confirm what your Apple Account already owns.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Children</h3>
+        <p>Pegloft is a card game for general audiences and is not directed to children under 13. We do not knowingly collect personal information from children. If you believe a child has given us information, email us and we will help.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Retention and deleting your data</h3>
+        <p>We keep no personal profile and hold no data about you on any server of ours. Your progress lives on your device: delete the app, or reset your progress in the app&rsquo;s Settings, to remove it. Ad data held by Google is controlled through Google&rsquo;s own tools linked above.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Your rights</h3>
+        <p>Depending on where you live (for example under the GDPR in the EEA and UK, or the CCPA/CPRA in California), you may have the right to access, correct, delete or restrict the use of your personal information, to object to profiling for advertising, and to complain to a data protection authority. Because we hold no personal profile, most requests can be met from your device settings; email us for anything else. We do not sell personal information. The only sharing for advertising is the AdMob use described above, which you can decline.</p>
+      </div>
+      <div class="legal-block">
+        <h3>International transfers</h3>
+        <p>Google processes data in the United States and other countries under its own safeguards.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Security</h3>
+        <p>The app has no account and no server of ours. Data sent to Google and Apple travels over encrypted connections.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Changes to this policy</h3>
+        <p>If we change this policy in a material way, we will update this page and mention it in the App Store release notes.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Contact</h3>
+        <p>Questions about privacy? Email <a href="mailto:pals_green.1m@icloud.com">pals_green.1m@icloud.com</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="terms">
+  <div class="content-wrap">
+    <div class="section">
+      <span class="section-tag">Legal</span>
+      <h2>Terms of Use</h2>
+      <span class="legal-date">Last updated: December 2026</span>
+
+      <div class="legal-block">
+        <h3>Using Pegloft</h3>
+        <p>By using Pegloft: Cribbage Card Game you agree to these terms. If you do not agree, please do not use the app.</p>
+      </div>
+      <div class="legal-block">
+        <h3>The game and ads</h3>
+        <p>Pegloft is free to play and is supported by ads from Google AdMob. By using the free version you agree to see them. They can be removed with the Remove Ads purchase.</p>
+      </div>
+      <div class="legal-block">
+        <h3>In-app purchases</h3>
+        <p>Pegloft offers optional purchases, none of them a subscription and none with recurring charges: <strong>Remove Ads</strong> (one-time, Family Sharing on); <strong>Starter Bundle</strong> (one-time: coins, Streak Savers and a peg set, plus seven ad-free days when bought in your first week); <strong>coin packs</strong> of 1,000, 3,300, 5,800 and 12,500 coins (consumable); four <strong>Heirloom sets</strong> (one-time, each a board, pegs, card back and felt in one theme); and <strong>Collector&rsquo;s Unlock</strong> (one-time, unlocks the common, uncommon and rare items). What each purchase contains is shown in the Shop before you buy.</p><p>Payment is charged to your Apple Account when you confirm, at the price shown in the app and the App Store for your region. Refunds are handled by Apple under its policies. If a coin pack is refunded, the coins it gave can be deducted from your balance and your next earnings. You can restore one-time purchases at any time in the Shop or in <strong>Settings &gt; Support &gt; Restore purchases</strong>.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Coins</h3>
+        <p>Coins are a virtual in-game currency with no cash value. They cannot be exchanged for money, transferred or used to bet. They are used only for cosmetics and Streak Savers. Nothing you can buy changes the deal, the computer&rsquo;s skill or the scoring. There are no random rewards.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Your data</h3>
+        <p>Your progress is stored on your device and, if you use iCloud, in your iCloud storage. We are not liable for progress lost through device loss, deletion or failure.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Fair deal</h3>
+        <p>The Deal Seal and verification show that the order of the deck was fixed before each hand. They do not guarantee any result, and a single-player game on your device cannot prove anything about its own developer.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Acceptable use</h3>
+        <p>Use Pegloft only for lawful, personal entertainment. Do not copy, reverse-engineer or redistribute the app or its content, or interfere with the App Store&rsquo;s purchase systems.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Intellectual property</h3>
+        <p>The app, its characters, artwork, sounds and design belong to the developer or its licensors. You receive a personal, non-exclusive, non-transferable licence to use the app on your Apple devices. &ldquo;Cribbage&rdquo; is the name of a traditional card game; Pegloft is not affiliated with or sanctioned by any cribbage association or card manufacturer.</p>
+      </div>
+      <div class="legal-block">
+        <h3>No warranty</h3>
+        <p>The app is provided &ldquo;as is&rdquo; without warranties of any kind. To the extent permitted by law, we are not liable for any indirect or consequential damages, or for lost data, arising from use of the app.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Apple&rsquo;s standard terms</h3>
+        <p>Your use of the app is also governed by Apple&rsquo;s <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Licensed Application End User License Agreement (EULA)</a>. Apple is not responsible for the app or its content.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Changes</h3>
+        <p>We may update these terms. Continued use after an update means you accept the new terms.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Contact</h3>
+        <p>Questions? Email <a href="mailto:pals_green.1m@icloud.com">pals_green.1m@icloud.com</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-nav">
+    <a href="#support">Support</a>
+    <a href="#privacy">Privacy Policy</a>
+    <a href="#terms">Terms of Use</a>
+    <a href="mailto:pals_green.1m@icloud.com">pals_green.1m@icloud.com</a>
+  </div>
+  <p class="footer-copy">&copy; 2026 Pegloft. All rights reserved.</p>
+  <a href="../../" class="footer-back">&larr; All apps</a>
+</footer>
+
+<script>
+  document.querySelectorAll('.faq-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(i => {
+        i.classList.remove('open');
+        i.querySelector('.faq-btn').setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(a => a.classList.remove('active'));
+        const active = document.querySelector(`.nav-links a[href="#${entry.target.id}"]`);
+        if (active) active.classList.add('active');
+      }
+    });
+  }, { rootMargin: '-40% 0px -55% 0px' });
+  sections.forEach(s => observer.observe(s));
+</script>
+
+</body>
+</html>
