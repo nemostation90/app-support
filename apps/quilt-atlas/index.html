@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quilt Atlas: US States Puzzle — Support</title>
+  <meta name="description" content="Support, Privacy Policy, and Terms of Use for Quilt Atlas: US States Puzzle, the kids' US states geography puzzle for ages 6 to 11. No ads, no tracking, no data collected.">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --t950: #4E1F14;
+      --t900: #8A3B26;
+      --t700: #C4553B;
+      --t500: #E07A5F;
+      --t300: #F6CDBE;
+      --t100: #FAE3DA;
+      --t50:  #FEF5F1;
+      --cream: #FFF9F4;
+      --white: #FFFFFF;
+      --gray100: #F3F4F6;
+      --gray200: #E5E7EB;
+      --gray400: #9CA3AF;
+      --gray600: #4B5563;
+      --gray800: #1F2937;
+      --text: #22201C;
+      --coral: #FF7366;
+      --sun: #FFD24D;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(255,255,255,0.93);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--t100);
+    }
+    .nav-inner {
+      max-width: 860px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 58px; padding: 0 24px; gap: 16px;
+    }
+    .nav-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--t900); }
+    .nav-brand-icon {
+      width: 30px; height: 30px; border-radius: 8px;
+      background: linear-gradient(135deg, var(--t700), var(--t500));
+      display: flex; align-items: center; justify-content: center; color: var(--white);
+    }
+    .nav-brand span { font-size: 15px; font-weight: 700; letter-spacing: -0.2px; }
+    .nav-links { display: flex; gap: 2px; list-style: none; }
+    .nav-links a {
+      display: block; padding: 6px 13px; border-radius: 20px;
+      font-size: 13.5px; font-weight: 500; color: var(--gray600);
+      text-decoration: none; transition: all 0.18s;
+    }
+    .nav-links a:hover, .nav-links a.active { color: var(--t900); background: var(--t100); }
+
+    /* ── HERO ── */
+    .hero {
+      background: linear-gradient(150deg, var(--t900) 0%, var(--t700) 55%, #D9694F 100%);
+      padding: 72px 24px 80px; text-align: center; position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: ''; position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse at 15% 60%, rgba(224,122,95,0.22) 0%, transparent 55%),
+        radial-gradient(ellipse at 85% 20%, rgba(255,210,77,0.14) 0%, transparent 50%);
+      pointer-events: none;
+    }
+    .hero-inner { position: relative; z-index: 1; }
+    .app-icon {
+      width: 100px; height: 100px; border-radius: 24px; margin: 0 auto 22px;
+      box-shadow: 0 24px 64px rgba(0,0,0,0.32), 0 0 0 3px rgba(255,255,255,0.14);
+      object-fit: cover;
+    }
+    .hero h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(30px, 5.5vw, 54px);
+      font-weight: 700; color: var(--white);
+      letter-spacing: -1.5px; line-height: 1.1; margin-bottom: 14px;
+    }
+    .hero-sub { font-size: 16px; color: var(--t300); max-width: 500px; margin: 0 auto 28px; line-height: 1.6; }
+    .coming-soon-pill {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2);
+      color: rgba(255,255,255,0.78); padding: 9px 18px; border-radius: 24px;
+      font-size: 13px; font-weight: 500;
+    }
+
+    /* ── FEATURES STRIP ── */
+    .features-strip { background: var(--t50); border-bottom: 1px solid var(--t100); padding: 28px 24px; }
+    .features-list { display: flex; gap: 10px; max-width: 860px; margin: 0 auto; flex-wrap: wrap; justify-content: center; }
+    .feature-chip {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--white); border: 1px solid #F3D2C6; border-radius: 20px;
+      padding: 7px 14px; font-size: 13px; font-weight: 500; color: var(--t700); white-space: nowrap;
+    }
+    .feature-chip svg { color: var(--t500); flex-shrink: 0; }
+
+    /* ── INFO BANNER ── */
+    .disclaimer-banner { background: #FFF6E8; border-bottom: 1px solid #FCE4B6; padding: 18px 24px; }
+    .disclaimer-inner {
+      max-width: 860px; margin: 0 auto; display: flex; align-items: flex-start; gap: 12px;
+      font-size: 13.5px; color: #92400E; line-height: 1.6;
+    }
+    .disclaimer-inner svg { flex-shrink: 0; margin-top: 2px; }
+    .disclaimer-inner strong { color: #78350F; }
+
+    /* ── CONTENT ── */
+    .content-wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+    .section { padding: 76px 0; border-bottom: 1px solid var(--t100); }
+    .section:last-of-type { border-bottom: none; }
+    .section-tag {
+      display: inline-block; font-size: 10.5px; font-weight: 700;
+      letter-spacing: 2.2px; text-transform: uppercase;
+      color: var(--t500); background: var(--t50);
+      padding: 5px 12px; border-radius: 20px; margin-bottom: 14px;
+    }
+    .section h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(26px, 4vw, 38px);
+      font-weight: 700; color: var(--t900);
+      letter-spacing: -0.8px; line-height: 1.2; margin-bottom: 8px;
+    }
+    .section-lead { font-size: 16px; color: var(--gray600); line-height: 1.7; margin-bottom: 40px; }
+
+    /* FAQ */
+    .faq { display: flex; flex-direction: column; }
+    .faq-item { border-bottom: 1px solid var(--t100); }
+    .faq-item:first-child { border-top: 1px solid var(--t100); }
+    .faq-btn {
+      width: 100%; text-align: left; background: none; border: none; padding: 20px 0; cursor: pointer;
+      display: flex; justify-content: space-between; align-items: center; gap: 16px;
+      font-size: 15.5px; font-weight: 600; color: var(--t900); transition: color 0.18s;
+    }
+    .faq-btn:hover { color: var(--t700); }
+    .faq-icon {
+      flex-shrink: 0; width: 22px; height: 22px; display: flex; align-items: center; justify-content: center;
+      color: var(--t500); transition: transform 0.25s ease;
+    }
+    .faq-item.open .faq-icon { transform: rotate(180deg); }
+    .faq-body { max-height: 0; overflow: hidden; transition: max-height 0.35s ease; }
+    .faq-item.open .faq-body { max-height: 600px; }
+    .faq-body p { font-size: 14.5px; color: var(--gray600); line-height: 1.75; padding-bottom: 20px; }
+
+    /* Contact */
+    .contact-card {
+      margin-top: 52px; background: linear-gradient(140deg, var(--t900) 0%, var(--t700) 100%);
+      border-radius: 28px; padding: 44px 40px; text-align: center; position: relative; overflow: hidden;
+    }
+    .contact-card::before {
+      content: ''; position: absolute; inset: 0;
+      background: radial-gradient(ellipse at 25% 60%, rgba(224,122,95,0.26) 0%, transparent 60%);
+    }
+    .contact-inner { position: relative; }
+    .contact-icon {
+      width: 52px; height: 52px; background: rgba(255,255,255,0.12); border-radius: 50%;
+      display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; color: var(--t300);
+    }
+    .contact-card h3 { font-family: Georgia, "Times New Roman", serif; font-size: 22px; font-weight: 700; color: var(--white); margin-bottom: 8px; }
+    .contact-card p { font-size: 15px; color: var(--t300); margin-bottom: 26px; }
+    .contact-btn {
+      display: inline-block; background: var(--white); color: var(--t900);
+      padding: 12px 30px; border-radius: 25px; font-size: 15px; font-weight: 600; text-decoration: none;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.22); transition: transform 0.18s, box-shadow 0.18s;
+    }
+    .contact-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 36px rgba(0,0,0,0.3); }
+
+    /* Legal */
+    .legal-date { display: inline-block; font-size: 12.5px; color: var(--gray400); background: var(--gray100); padding: 4px 12px; border-radius: 12px; margin-bottom: 36px; }
+    .legal-block { margin-bottom: 32px; }
+    .legal-block h3 { font-size: 16px; font-weight: 700; color: var(--t900); margin-bottom: 10px; }
+    .legal-block p, .legal-block li { font-size: 14.5px; color: var(--gray600); line-height: 1.8; }
+    .legal-block p + p { margin-top: 10px; }
+    .legal-block ul { padding-left: 20px; margin-top: 8px; }
+    .legal-block ul li { margin-bottom: 5px; }
+    .legal-block a { color: var(--t700); }
+    .legal-sub { font-size: 14.5px; font-weight: 600; color: var(--t900); margin-top: 14px; margin-bottom: 4px; }
+
+    /* ── FOOTER ── */
+    footer { background: var(--t950); padding: 44px 24px; text-align: center; }
+    .footer-inner { max-width: 720px; margin: 0 auto; }
+    .footer-mark { width: 36px; height: 36px; background: rgba(255,255,255,0.08); border-radius: 10px; display: flex; align-items: center; justify-content: center; margin: 0 auto 18px; color: var(--t300); font-size: 18px; }
+    .footer-nav { display: flex; justify-content: center; gap: 6px; margin-bottom: 18px; flex-wrap: wrap; }
+    .footer-nav a { font-size: 13px; color: var(--t300); opacity: 0.7; text-decoration: none; padding: 4px 10px; transition: opacity 0.18s; }
+    .footer-nav a:hover { opacity: 1; }
+    .footer-sep { color: rgba(255,255,255,0.15); font-size: 13px; line-height: 1; }
+    .footer-copy { font-size: 12.5px; color: rgba(255,255,255,0.25); }
+    .footer-back { display: inline-block; margin-top: 12px; font-size: 12.5px; color: var(--t300); opacity: 0.6; text-decoration: none; }
+    .footer-back:hover { opacity: 1; }
+
+    @media (max-width: 640px) {
+      .nav-links { display: none; }
+      .hero { padding: 56px 20px 64px; }
+      .hero h1 { letter-spacing: -0.8px; }
+      .section { padding: 56px 0; }
+      .contact-card { padding: 32px 24px; }
+      .features-list { justify-content: flex-start; }
+      .disclaimer-inner { font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="nav-brand">
+      <span class="nav-brand-icon">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+      </span>
+      <span>Quilt Atlas</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#support">Support</a></li>
+      <li><a href="#privacy">Privacy Policy</a></li>
+      <li><a href="#terms">Terms of Use</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-inner">
+    <img class="app-icon" src="icon.png" alt="Quilt Atlas: US States Puzzle">
+    <h1>Quilt Atlas: US States Puzzle</h1>
+    <p class="hero-sub">A cosy geography puzzle for kids aged 6 to 11. Stitch the 50 states into a patchwork quilt map. No ads, no tracking, and no data collected: progress stays on the device.</p>
+    <span class="coming-soon-pill">
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      Coming soon to the App Store
+    </span>
+  </div>
+</header>
+
+<!-- FEATURE CHIPS -->
+<div class="features-strip">
+  <div class="features-list">
+    <span class="feature-chip">
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+      US states puzzle, ages 6 to 11
+    </span>
+    <span class="feature-chip">
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+      No ads · no tracking · no account
+    </span>
+    <span class="feature-chip">
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/><line x1="2" y1="2" x2="22" y2="22"/></svg>
+      Works offline
+    </span>
+    <span class="feature-chip">
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      Grown-up gate on shop and links
+    </span>
+    <span class="feature-chip">
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+      One optional purchase, no subscription
+    </span>
+  </div>
+</div>
+
+<!-- INFO -->
+<div class="disclaimer-banner">
+  <div class="disclaimer-inner">
+    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+    <span><strong>Built for children, safe for parents.</strong> Quilt Atlas collects no personal information from anyone, including children. A grown-up gate (a multiplication question) guards the shop, the grown-ups' settings and every external link.</span>
+  </div>
+</div>
+
+<!-- SUPPORT -->
+<section id="support">
+  <div class="content-wrap">
+    <div class="section">
+      <span class="section-tag">Help &amp; Support</span>
+      <h2>Frequently Asked Questions</h2>
+      <p class="section-lead">Quick answers to common questions about Quilt Atlas.</p>
+
+      <div class="faq">
+
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">
+            What is Quilt Atlas?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-body">
+            <p>Quilt Atlas: US States Puzzle is a geography puzzle for kids aged 6 to 11. Children place the states of the USA onto a patchwork quilt map, learning where each state is, one patch at a time.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">
+            How do I restore my purchase?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-body">
+            <p>Open the grown-ups' corner (see the next question), then tap "Restore purchases". Make sure you are signed in with the same Apple Account that made the original purchase. "All 50 States" is a non-consumable purchase with Family Sharing, so family members can use it too.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">
+            How do I reach the grown-ups' corner?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-body">
+            <p>Tap the grown-ups' corner button on the home screen and answer the multiplication question. The same grown-up gate protects the shop, the grown-ups' settings and every link that leaves the app, so children cannot make a purchase or open a website by accident.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">
+            Is my child's progress saved on other devices?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-body">
+            <p>No. Progress is stored only on the device where your child plays. It is not synced to an account or the cloud, so it does not move to another device or come back after the app is deleted. Family Sharing shares the purchase, not the progress.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">
+            What does the purchase unlock?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-body">
+            <p>One optional, one-time in-app purchase, "All 50 States" (non-consumable), unlocks every state. There is no subscription and there are no ads.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">
+            How do I request a refund?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-body">
+            <p>All refunds are handled by Apple. Please visit <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a> or contact Apple Support.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">
+            How do I delete my child's data?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-body">
+            <p>Quilt Atlas holds no data about your child anywhere except on the device. Deleting the app deletes all progress, and nothing is left on any server because we have none.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">
+            How do I contact you?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-body">
+            <p>Email <a href="mailto:pals_green.1m@icloud.com?subject=Quilt%20Atlas%20Support">pals_green.1m@icloud.com</a>. We usually reply within 24 to 48 hours.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-inner">
+          <div class="contact-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <h3>Still need help?</h3>
+          <p>We usually reply within 24–48 hours.</p>
+          <a href="mailto:pals_green.1m@icloud.com?subject=Quilt%20Atlas%20Support" class="contact-btn">Email Support</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRIVACY -->
+<section id="privacy" style="background: var(--cream);">
+  <div class="content-wrap">
+    <div class="section">
+      <span class="section-tag">Legal</span>
+      <h2>Privacy Policy</h2>
+      <p class="section-lead">Quilt Atlas collects no data at all. Progress stays on the device.</p>
+      <span class="legal-date">Effective Date: December 18, 2026</span>
+
+      <div class="legal-block">
+        <h3>Overview</h3>
+        <p>Quilt Atlas: US States Puzzle is a children's geography game. It collects no data from anyone. We have no servers, no accounts and no cloud backend, and the app does not use the network. We never see, receive, transmit or store anything about you or your child.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Data We Collect</h3>
+        <p>None. Quilt Atlas does not collect, record or transmit any personal information or usage data.</p>
+        <p>The only thing the app remembers is your child's game progress (which states are placed, stars and settings). It is saved on the device alone and never leaves it.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Ads, Analytics &amp; Third Parties</h3>
+        <p>Quilt Atlas has no advertising, no analytics, no tracking, no attribution tools and no third-party SDKs. Nothing is shared with any third party, and there is no behavioural profiling.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Grown-Up Gate</h3>
+        <p>A grown-up gate (a multiplication question) guards the shop, the grown-ups' settings and every link that leaves the app, so children cannot reach them by accident.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>In-App Purchase</h3>
+        <p>One optional in-app purchase, "All 50 States" (non-consumable, Family Sharing), is handled entirely by Apple through the App Store. Quilt Atlas never sees or stores any payment details, and we receive no personal or payment data. Purchases can be restored from the grown-ups' corner.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Children's Privacy (COPPA)</h3>
+        <p>Quilt Atlas is made for children aged 6 to 11. We collect no personal information from anyone, including children, so there is nothing to disclose, share or delete on our side, and no parental consent to a data practice is needed. The app contains no ads, no tracking and no links a child can follow without the grown-up gate.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Data Deletion</h3>
+        <p>All progress is stored only on the device. Deleting the app deletes all of it. We hold no data anywhere else.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Changes to This Policy</h3>
+        <p>If we make material changes to this policy, we will note them in the App Store release notes.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Contact</h3>
+        <p>Questions about this Privacy Policy:<br>
+        <a href="mailto:pals_green.1m@icloud.com">pals_green.1m@icloud.com</a></p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TERMS -->
+<section id="terms">
+  <div class="content-wrap">
+    <div class="section">
+      <span class="section-tag">Legal</span>
+      <h2>Terms of Use</h2>
+      <p class="section-lead">By downloading or using Quilt Atlas, you agree to these terms.</p>
+      <span class="legal-date">Effective Date: December 18, 2026</span>
+
+      <div class="legal-block">
+        <h3>Agreement</h3>
+        <p>By downloading or using Quilt Atlas: US States Puzzle, you agree to these Terms of Use. These terms apply to the parent or guardian who installs the app for a child. Use of the app is also governed by Apple's standard <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Licensed Application End User License Agreement</a>, which applies unless a separate agreement is stated.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>What Quilt Atlas Is</h3>
+        <p>Quilt Atlas is an educational puzzle game that helps children aged 6 to 11 learn the states of the USA. It runs entirely on your device and does not connect to any server.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>In-App Purchase</h3>
+        <p>An optional one-time purchase, "All 50 States", unlocks every state. It is a non-consumable purchase processed by Apple through the App Store, it supports Family Sharing, and there is no subscription and no recurring charge. Your local price is shown at the time of purchase. Quilt Atlas does not process or store any payment information.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Restore Purchases</h3>
+        <p>If you already bought "All 50 States", you can restore it at any time from the grown-ups' corner, using the same Apple Account.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Refunds</h3>
+        <p>All refunds are handled by Apple. Please visit <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a> or contact Apple Support.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>User Data</h3>
+        <p>Progress is stored locally on your device. Quilt Atlas does not collect or transmit it and shares nothing with third parties. You are responsible for the data on your device.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Intellectual Property</h3>
+        <p>All content in Quilt Atlas, including artwork, maps and copy, belongs to its developer. You may not reproduce, distribute or create derivative works from app content without written permission.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Disclaimer of Warranties</h3>
+        <p>Quilt Atlas is provided "as is" without warranties of any kind. Maps in the game are simplified for play and are not for navigation or official reference.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Limitation of Liability</h3>
+        <p>To the maximum extent permitted by applicable law, the developer is not liable for any indirect, incidental or consequential damages arising from your use of the app.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Changes to These Terms</h3>
+        <p>We may update these Terms at any time. Material changes will be noted in the App Store release notes. Continued use of the app after an update means you accept the revised terms.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Contact</h3>
+        <p>Questions about these Terms of Use:<br>
+        <a href="mailto:pals_green.1m@icloud.com">pals_green.1m@icloud.com</a></p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-mark">🧵</div>
+    <div class="footer-nav">
+      <a href="#support">Support</a>
+      <span class="footer-sep">·</span>
+      <a href="#privacy">Privacy Policy</a>
+      <span class="footer-sep">·</span>
+      <a href="#terms">Terms of Use</a>
+      <span class="footer-sep">·</span>
+      <a href="mailto:pals_green.1m@icloud.com">pals_green.1m@icloud.com</a>
+    </div>
+    <p class="footer-copy">© 2026 Quilt Atlas. All rights reserved.</p>
+    <a href="../../" class="footer-back">← All apps</a>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('.faq-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(i => {
+        i.classList.remove('open');
+        i.querySelector('.faq-btn').setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(a => a.classList.remove('active'));
+        const active = document.querySelector(`.nav-links a[href="#${entry.target.id}"]`);
+        if (active) active.classList.add('active');
+      }
+    });
+  }, { rootMargin: '-40% 0px -55% 0px' });
+  sections.forEach(s => observer.observe(s));
+</script>
+
+</body>
+</html>
