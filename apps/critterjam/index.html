@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Critterjam: Kids Beat Band — Support</title>
+  <meta name="description" content="Support, Privacy Policy, and Terms of Use for Critterjam: Kids Beat Band, a wordless felt-critter music toy for children. No data collected, no ads, no tracking.">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --t950: #2E1540;
+      --t900: #4A2166;
+      --t700: #8A3FB5;
+      --t500: #B565D9;
+      --t300: #E3C2F3;
+      --t100: #F3E4FA;
+      --t50:  #FAF3FD;
+      --cream: #FFFBF2;
+      --white: #FFFFFF;
+      --gray100: #F3F4F6;
+      --gray200: #E5E7EB;
+      --gray400: #9CA3AF;
+      --gray600: #4B5563;
+      --gray800: #1F2937;
+      --text: #22201C;
+      --coral: #FF7366;
+      --sun: #FFD24D;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(255,255,255,0.93);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--t100);
+    }
+    .nav-inner {
+      max-width: 860px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 58px; padding: 0 24px; gap: 16px;
+    }
+    .nav-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--t900); }
+    .nav-brand-icon {
+      width: 30px; height: 30px; border-radius: 8px;
+      background: linear-gradient(135deg, var(--t700), var(--t500));
+      display: flex; align-items: center; justify-content: center; color: var(--white);
+    }
+    .nav-brand span { font-size: 15px; font-weight: 700; letter-spacing: -0.2px; }
+    .nav-links { display: flex; gap: 2px; list-style: none; }
+    .nav-links a {
+      display: block; padding: 6px 13px; border-radius: 20px;
+      font-size: 13.5px; font-weight: 500; color: var(--gray600);
+      text-decoration: none; transition: all 0.18s;
+    }
+    .nav-links a:hover, .nav-links a.active { color: var(--t900); background: var(--t100); }
+
+    /* ── HERO ── */
+    .hero {
+      background: linear-gradient(150deg, var(--t900) 0%, var(--t700) 55%, #A14FCB 100%);
+      padding: 72px 24px 80px; text-align: center; position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: ''; position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse at 15% 60%, rgba(181,101,217,0.20) 0%, transparent 55%),
+        radial-gradient(ellipse at 85% 20%, rgba(255,210,77,0.14) 0%, transparent 50%);
+      pointer-events: none;
+    }
+    .hero-inner { position: relative; z-index: 1; }
+    .app-icon {
+      width: 100px; height: 100px; border-radius: 24px; margin: 0 auto 22px;
+      box-shadow: 0 24px 64px rgba(0,0,0,0.32), 0 0 0 3px rgba(255,255,255,0.14);
+      object-fit: cover;
+    }
+    .hero h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(30px, 5.5vw, 54px);
+      font-weight: 700; color: var(--white);
+      letter-spacing: -1.5px; line-height: 1.1; margin-bottom: 14px;
+    }
+    .hero-sub { font-size: 16px; color: var(--t300); max-width: 500px; margin: 0 auto 28px; line-height: 1.6; }
+    .coming-soon-pill {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2);
+      color: rgba(255,255,255,0.78); padding: 9px 18px; border-radius: 24px;
+      font-size: 13px; font-weight: 500;
+    }
+
+    /* ── FEATURES STRIP ── */
+    .features-strip { background: var(--t50); border-bottom: 1px solid var(--t100); padding: 28px 24px; }
+    .features-list { display: flex; gap: 10px; max-width: 860px; margin: 0 auto; flex-wrap: wrap; justify-content: center; }
+    .feature-chip {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--white); border: 1px solid #E4C6F2; border-radius: 20px;
+      padding: 7px 14px; font-size: 13px; font-weight: 500; color: var(--t700); white-space: nowrap;
+    }
+    .feature-chip svg { color: var(--t500); flex-shrink: 0; }
+
+    /* ── INFO BANNER ── */
+    .disclaimer-banner { background: #FFF6E8; border-bottom: 1px solid #FCE4B6; padding: 18px 24px; }
+    .disclaimer-inner {
+      max-width: 860px; margin: 0 auto; display: flex; align-items: flex-start; gap: 12px;
+      font-size: 13.5px; color: #92400E; line-height: 1.6;
+    }
+    .disclaimer-inner svg { flex-shrink: 0; margin-top: 2px; }
+    .disclaimer-inner strong { color: #78350F; }
+
+    /* ── CONTENT ── */
+    .content-wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+    .section { padding: 76px 0; border-bottom: 1px solid var(--t100); }
+    .section:last-of-type { border-bottom: none; }
+    .section-tag {
+      display: inline-block; font-size: 10.5px; font-weight: 700;
+      letter-spacing: 2.2px; text-transform: uppercase;
+      color: var(--t500); background: var(--t50);
+      padding: 5px 12px; border-radius: 20px; margin-bottom: 14px;
+    }
+    .section h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(26px, 4vw, 38px);
+      font-weight: 700; color: var(--t900);
+      letter-spacing: -0.8px; line-height: 1.2; margin-bottom: 8px;
+    }
+    .section-lead { font-size: 16px; color: var(--gray600); line-height: 1.7; margin-bottom: 40px; }
+
+    /* FAQ */
+    .faq { display: flex; flex-direction: column; }
+    .faq-item { border-bottom: 1px solid var(--t100); }
+    .faq-item:first-child { border-top: 1px solid var(--t100); }
+    .faq-btn {
+      width: 100%; text-align: left; background: none; border: none; padding: 20px 0; cursor: pointer;
+      display: flex; justify-content: space-between; align-items: center; gap: 16px;
+      font-size: 15.5px; font-weight: 600; color: var(--t900); transition: color 0.18s;
+    }
+    .faq-btn:hover { color: var(--t700); }
+    .faq-icon {
+      flex-shrink: 0; width: 22px; height: 22px; display: flex; align-items: center; justify-content: center;
+      color: var(--t500); transition: transform 0.25s ease;
+    }
+    .faq-item.open .faq-icon { transform: rotate(180deg); }
+    .faq-body { max-height: 0; overflow: hidden; transition: max-height 0.35s ease; }
+    .faq-item.open .faq-body { max-height: 600px; }
+    .faq-body p { font-size: 14.5px; color: var(--gray600); line-height: 1.75; padding-bottom: 20px; }
+
+    /* Contact */
+    .contact-card {
+      margin-top: 52px; background: linear-gradient(140deg, var(--t900) 0%, var(--t700) 100%);
+      border-radius: 28px; padding: 44px 40px; text-align: center; position: relative; overflow: hidden;
+    }
+    .contact-card::before {
+      content: ''; position: absolute; inset: 0;
+      background: radial-gradient(ellipse at 25% 60%, rgba(181,101,217,0.24) 0%, transparent 60%);
+    }
+    .contact-inner { position: relative; }
+    .contact-icon {
+      width: 52px; height: 52px; background: rgba(255,255,255,0.12); border-radius: 50%;
+      display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; color: var(--t300);
+    }
+    .contact-card h3 { font-family: Georgia, "Times New Roman", serif; font-size: 22px; font-weight: 700; color: var(--white); margin-bottom: 8px; }
+    .contact-card p { font-size: 15px; color: var(--t300); margin-bottom: 26px; }
+    .contact-btn {
+      display: inline-block; background: var(--white); color: var(--t900);
+      padding: 12px 30px; border-radius: 25px; font-size: 15px; font-weight: 600; text-decoration: none;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.22); transition: transform 0.18s, box-shadow 0.18s;
+    }
+    .contact-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 36px rgba(0,0,0,0.3); }
+
+    /* Legal */
+    .legal-date { display: inline-block; font-size: 12.5px; color: var(--gray400); background: var(--gray100); padding: 4px 12px; border-radius: 12px; margin-bottom: 36px; }
+    .legal-block { margin-bottom: 32px; }
+    .legal-block h3 { font-size: 16px; font-weight: 700; color: var(--t900); margin-bottom: 10px; }
+    .legal-block p, .legal-block li { font-size: 14.5px; color: var(--gray600); line-height: 1.8; }
+    .legal-block p + p { margin-top: 10px; }
+    .legal-block ul { padding-left: 20px; margin-top: 8px; }
+    .legal-block ul li { margin-bottom: 5px; }
+    .legal-block a { color: var(--t700); }
+    .legal-sub { font-size: 14.5px; font-weight: 600; color: var(--t900); margin-top: 14px; margin-bottom: 4px; }
+
+    /* ── FOOTER ── */
+    footer { background: var(--t950); padding: 44px 24px; text-align: center; }
+    .footer-inner { max-width: 720px; margin: 0 auto; }
+    .footer-mark { width: 36px; height: 36px; background: rgba(255,255,255,0.08); border-radius: 10px; display: flex; align-items: center; justify-content: center; margin: 0 auto 18px; color: var(--t300); font-size: 18px; }
+    .footer-nav { display: flex; justify-content: center; gap: 6px; margin-bottom: 18px; flex-wrap: wrap; }
+    .footer-nav a { font-size: 13px; color: var(--t300); opacity: 0.7; text-decoration: none; padding: 4px 10px; transition: opacity 0.18s; }
+    .footer-nav a:hover { opacity: 1; }
+    .footer-sep { color: rgba(255,255,255,0.15); font-size: 13px; line-height: 1; }
+    .footer-copy { font-size: 12.5px; color: rgba(255,255,255,0.25); }
+    .footer-back { display: inline-block; margin-top: 12px; font-size: 12.5px; color: var(--t300); opacity: 0.6; text-decoration: none; }
+    .footer-back:hover { opacity: 1; }
+
+    @media (max-width: 640px) {
+      .nav-links { display: none; }
+      .hero { padding: 56px 20px 64px; }
+      .hero h1 { letter-spacing: -0.8px; }
+      .section { padding: 56px 0; }
+      .contact-card { padding: 32px 24px; }
+      .features-list { justify-content: flex-start; }
+      .disclaimer-inner { font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="nav-brand">
+      <span class="nav-brand-icon">
+        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      </span>
+      <span>Critterjam</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#support">Support</a></li>
+      <li><a href="#privacy">Privacy Policy</a></li>
+      <li><a href="#terms">Terms of Use</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-inner">
+    <img class="app-icon" src="icon.png" alt="Critterjam: Kids Beat Band">
+    <h1>Critterjam: Kids Beat Band</h1>
+    <p class="hero-sub">A wordless music toy where children drag sound badges onto felt critters to build a song. No ads, no tracking, nothing collected.</p>
+    <a class="coming-soon-pill" href="https://apps.apple.com/app/id6849265733" style="text-decoration:none;">
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z"/></svg>
+      View on the App Store
+    </a>
+  </div>
+</header>
+
+<!-- FEATURE CHIPS -->
+<div class="features-strip">
+  <div class="features-list">
+    <span class="feature-chip">
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      Build a song with felt critters
+    </span>
+    <span class="feature-chip">
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>
+      Wordless, ages 6 to 8
+    </span>
+    <span class="feature-chip">
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+      No ads &middot; no tracking &middot; no accounts
+    </span>
+    <span class="feature-chip">
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-6"/></svg>
+      One-time unlock, no subscription
+    </span>
+  </div>
+</div>
+
+<!-- INFO -->
+<div class="disclaimer-banner">
+  <div class="disclaimer-inner">
+    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+    <span><strong>Made for children, run by grown-ups.</strong> Purchases, links, the rating prompt, saving videos and settings sit behind the grown-ups&rsquo; corner (the key button, top-right), which asks a multiplication question written in words.</span>
+  </div>
+</div>
+
+<!-- SUPPORT -->
+<section id="support">
+  <div class="content-wrap">
+    <div class="section">
+      <span class="section-tag">Help &amp; Support</span>
+      <h2>Frequently Asked Questions</h2>
+      <p class="section-lead">Quick answers to common questions about Critterjam.</p>
+
+      <div class="faq">
+
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">
+            What is Critterjam: Kids Beat Band?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-body">
+            <p>Critterjam is a wordless music toy for children. Your child drags sound badges onto a band of friendly felt critters to build a song, and the critters play it back. There are three bands: Jungle Jam (free to try), Robot Rave and Ocean Splash. There is nothing to read, no score and no way to lose.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">
+            Is it safe for my child?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-body">
+            <p>Yes. Critterjam is made for the Kids Category (ages 6 to 8). It has no ads, no accounts, no analytics, no tracking and no third-party SDKs, and it uses no network except Apple's own StoreKit for the optional purchase. Purchases, links, the rating prompt, saving videos and settings are all behind a grown-ups' gate, a multiplication question written in words.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">
+            How do I reach the grown-ups' corner?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-body">
+            <p>Tap the key button in the top-right corner of the screen and answer the question in words. Inside you will find Restore Purchases, the rating request, Support and Privacy links, the video saving options and "Delete All My Data".</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">
+            There is no sound. What should I check?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-body">
+            <p>First check that the silent switch on the side of the iPhone is not on (or that your iPad is not muted) and that the volume is turned up. Also make sure Bluetooth headphones or speakers are not connected to a device that is switched off. If it is still silent, close Critterjam completely and open it again. If that does not help, write to us with your device and iOS version.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">
+            What does the purchase unlock, and how do I restore it?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-body">
+            <p>Jungle Jam is free. A single one-time purchase, "Unlock every band" ($4.99, or the equivalent price in your country), unlocks Robot Rave and Ocean Splash. It is a non-consumable purchase: no subscription, nothing renews. To restore it on a new device or after reinstalling, open the grown-ups' corner, answer the question and tap Restore Purchases. Use the same Apple Account that made the purchase.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">
+            Does Family Sharing work?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-body">
+            <p>Yes. "Unlock every band" supports Family Sharing. When the purchaser has Family Sharing turned on for the app, family members can use the unlock on their own devices. If it does not show up, open the grown-ups' corner and tap Restore Purchases.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">
+            The mystery critter cannot hear my child.
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-body">
+            <p>The mystery critter listens for about one second when your child taps it, and then sings the voice back in tune. The first time, a short screen for grown-ups explains this and iOS asks for permission. If the permission was turned off, open iOS Settings, then Critterjam, and turn Microphone on. The sound is processed in memory on the device, never saved and never sent anywhere.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">
+            My videos are not saving to Photos.
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-body">
+            <p>Saving a video of the jam is for grown-ups only: open the grown-ups' corner, answer the question and choose to save the video. Critterjam asks only for permission to add to your photo library and never reads your photos. If saving fails, open iOS Settings, then Critterjam, then Photos, and make sure adding photos is allowed.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">
+            How do I delete my data?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-body">
+            <p>Open the grown-ups' corner and tap "Delete All My Data". It erases the few settings the app keeps on the device (the last band played and the rating-request counters). Deleting the app removes them too. Critterjam holds no data anywhere else, so there is nothing on our side to delete.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">
+            How do I request a refund?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </button>
+          <div class="faq-body">
+            <p>Refunds are handled by Apple. Please visit <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a> or contact Apple Support.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-inner">
+          <div class="contact-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <h3>Still need help?</h3>
+          <p>We usually reply within 24&ndash;48 hours.</p>
+          <a href="mailto:pals_green.1m@icloud.com?subject=Critterjam%20Support" class="contact-btn">Email Support</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRIVACY -->
+<section id="privacy" style="background: var(--cream);">
+  <div class="content-wrap">
+    <div class="section">
+      <span class="section-tag">Legal</span>
+      <h2>Privacy Policy</h2>
+      <p class="section-lead">Critterjam collects no data. Anything it remembers stays on your device.</p>
+      <span class="legal-date">Effective Date: December 18, 2026</span>
+
+      <div class="legal-block">
+        <h3>Overview</h3>
+        <p>Critterjam: Kids Beat Band (&ldquo;Critterjam&rdquo;) is made for children, and it is built so that nothing about your child leaves the device. <strong>Critterjam collects no data.</strong> We have no servers, no accounts and no cloud backend, and we never see, receive or store anything you or your child do in the app. The developer is Quoc Nguyen.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Data We Collect</h3>
+        <p>None. Critterjam does not collect, transmit, sell or share personal information of any kind.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Data Kept on Your Device</h3>
+        <p>A very small amount of settings is kept on the device only, in the app&rsquo;s own storage, and never leaves it:</p>
+        <ul>
+          <li>The last band played</li>
+          <li>Counters used to decide when a grown-up may be asked for a rating (once per version, at most a few times a year)</li>
+        </ul>
+      </div>
+
+      <div class="legal-block">
+        <h3>Microphone</h3>
+        <p>The microphone is used only when your child taps the mystery critter, and then only for about one second. The sound is processed in memory on the device to sing the voice back in tune. It is never saved to storage and never sent anywhere. Before iOS asks for permission, a short screen explains this to the grown-up. You can turn the permission off at any time in iOS Settings, then Critterjam, then Microphone; the rest of the app keeps working.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Photos</h3>
+        <p>Critterjam asks for add-only access to your photo library, and only when a grown-up (after passing the grown-ups&rsquo; question) chooses to save a video of the jam. The app can add that video to your library; it can never read, list or access your existing photos.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>In-App Purchase</h3>
+        <p>The one-time purchase &ldquo;Unlock every band&rdquo; is processed entirely by Apple through the App Store using Apple&rsquo;s StoreKit. Critterjam never sees or stores payment information. This is the only network activity in the app, and it is performed by Apple&rsquo;s system. There are no subscriptions.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Analytics, Advertising &amp; Tracking</h3>
+        <p>Critterjam contains no ads, no analytics, no advertising or attribution frameworks and no third-party SDKs, and it does not track you or your child, within or across apps and websites.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Children&rsquo;s Privacy (COPPA, GDPR-K)</h3>
+        <p>Critterjam is made for the Kids Category and is designed for children aged 6 to 8. Because the app collects no personal information, there is nothing to collect from children, share with third parties or ask parental consent for. This is in line with the spirit and the requirements of COPPA in the United States and of the GDPR (including its rules for children) in Europe. Purchases, external links, the rating prompt, saving videos and settings are all placed behind a grown-ups&rsquo; gate, a multiplication question written in words.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Data Deletion</h3>
+        <p>You can erase the app&rsquo;s on-device settings at any time: open the grown-ups&rsquo; corner and tap &ldquo;Delete All My Data&rdquo;. Deleting the app removes them as well. We hold no data on any server, so there is nothing else to delete.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Changes to This Policy</h3>
+        <p>If this policy changes in a material way, we will say so in the App Store release notes and update the date below. Continued use of the app after an update means you accept the revised policy.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Contact</h3>
+        <p>Questions about this Privacy Policy:<br><a href="mailto:pals_green.1m@icloud.com">pals_green.1m@icloud.com</a></p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TERMS -->
+<section id="terms">
+  <div class="content-wrap">
+    <div class="section">
+      <span class="section-tag">Legal</span>
+      <h2>Terms of Use</h2>
+      <p class="section-lead">By downloading or using Critterjam, you agree to these terms.</p>
+      <span class="legal-date">Effective Date: December 18, 2026</span>
+
+      <div class="legal-block">
+        <h3>Agreement</h3>
+        <p>By downloading or using Critterjam: Kids Beat Band, you agree to these Terms of Use. These terms apply to the parent or guardian who installs the app and allows a child to use it.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>What Critterjam Is</h3>
+        <p>Critterjam is a wordless music toy for children. Children drag sound badges onto felt critters to build a song and hear it played back by one of three bands: Jungle Jam (free), Robot Rave and Ocean Splash. Everything runs on the device.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Intended Use</h3>
+        <p>Critterjam is designed for children aged 6 to 8 who play on a device owned by a parent or guardian. Purchases, links, the rating prompt, saving videos and settings are behind a grown-ups&rsquo; gate, and the grown-up is responsible for passing it. The app does not collect data from children.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>In-App Purchase</h3>
+        <p>Jungle Jam is free. A single one-time purchase, &ldquo;Unlock every band&rdquo; ($4.99 in the United States; the price in your country is shown in the App Store), unlocks Robot Rave and Ocean Splash. It is a non-consumable purchase processed by Apple, it supports Family Sharing, and it is not a subscription: nothing renews and nothing is charged again.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Restore Purchases</h3>
+        <p>If you bought the unlock before, you can restore it at any time from the grown-ups&rsquo; corner using the same Apple Account.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Refunds</h3>
+        <p>Refunds are handled by Apple. Please visit <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a> or contact Apple Support.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Microphone and Photos</h3>
+        <p>The microphone is used only when a child taps the mystery critter and only to sing the voice back in tune; the sound is never saved or sent. Photo access is add-only and used only to save a video that a grown-up chooses to save. See the Privacy Policy for details.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>User Data</h3>
+        <p>Critterjam has no accounts and no backend. The few settings it keeps stay on your device and can be erased with &ldquo;Delete All My Data&rdquo; in the grown-ups&rsquo; corner.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Intellectual Property</h3>
+        <p>All content in Critterjam, including the critters, artwork, music, sounds and text, belongs to the developer. You may not copy, distribute, or create derivative works from it, except for the videos you save of your own jams, which you may share for personal, non-commercial purposes.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Disclaimer of Warranties</h3>
+        <p>Critterjam is provided &ldquo;as is&rdquo;, without warranties of any kind, to the extent permitted by law.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Limitation of Liability</h3>
+        <p>To the maximum extent permitted by applicable law, the developer is not liable for any indirect, incidental or consequential damages arising from your use of the app. Please supervise young children&rsquo;s screen time and keep the volume at a comfortable level.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Apple</h3>
+        <p>These terms are between you and the developer, not Apple. Apple is not responsible for the app or its content, or for providing maintenance and support. Apple&rsquo;s standard Licensed Application End User License Agreement applies to your use of the app.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Changes to These Terms</h3>
+        <p>We may update these terms. Material changes will be noted in the App Store release notes. Continued use of the app after an update means you accept the revised terms.</p>
+      </div>
+
+      <div class="legal-block">
+        <h3>Contact</h3>
+        <p>Questions about these Terms of Use:<br><a href="mailto:pals_green.1m@icloud.com">pals_green.1m@icloud.com</a></p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-mark">&#127925;</div>
+    <div class="footer-nav">
+      <a href="#support">Support</a>
+      <span class="footer-sep">·</span>
+      <a href="#privacy">Privacy Policy</a>
+      <span class="footer-sep">·</span>
+      <a href="#terms">Terms of Use</a>
+      <span class="footer-sep">·</span>
+      <a href="mailto:pals_green.1m@icloud.com">pals_green.1m@icloud.com</a>
+    </div>
+    <p class="footer-copy">© 2026 Quoc Nguyen. Critterjam: Kids Beat Band. All rights reserved.</p>
+    <a href="../../" class="footer-back">← All apps</a>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('.faq-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(i => {
+        i.classList.remove('open');
+        i.querySelector('.faq-btn').setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(a => a.classList.remove('active'));
+        const active = document.querySelector(`.nav-links a[href="#${entry.target.id}"]`);
+        if (active) active.classList.add('active');
+      }
+    });
+  }, { rootMargin: '-40% 0px -55% 0px' });
+  sections.forEach(s => observer.observe(s));
+</script>
+
+</body>
+</html>
