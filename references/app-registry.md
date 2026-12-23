@@ -29,3 +29,4 @@
 | Gridwright Drawing Grid | gridwright | com.gridwrightapp.app | Prepare for Submission | 6826788209 |
 | Primed: Mini Paint Tracker | primed | com.primedhq.app | Available | 6785252582 |
 | Mendwick: Coding Adventure | mendwick | com.mendwickhq.app | Pre-release | 6843361227 |
+| Duskway: Teen Driving Log | duskway | com.duskwayhq.app | Pre-release | — |
