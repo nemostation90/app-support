@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Milkwren: Pumping &amp; Milk Stash — Support</title>
+  <meta name="description" content="Support, Privacy Policy, and Terms of Use for Milkwren: Pumping &amp; Milk Stash, a pumping log and milk-stash tracker for iPhone and iPad. Everything stays on your device, no account, no ads, no tracking.">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --n950: #1B1420;
+      --n900: #1B1420;
+      --n700: #6B3F63;
+      --n500: #8A5418;
+      --n300: #E6D9D6;
+      --n100: #EAE1DF;
+      --n50:  #F5F1F0;
+      --accent: #F2B56B;
+      --pearl: #F5F1F0;
+      --white: #FFFFFF;
+      --gray100: #F3F4F6;
+      --gray400: #6B6470;
+      --gray600: #4F4756;
+      --text: #1B1420;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(255,255,255,0.93);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--n100);
+    }
+    .nav-inner {
+      max-width: 860px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 58px; padding: 0 24px; gap: 16px;
+    }
+    .nav-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--n900); }
+    .nav-brand img { width: 30px; height: 30px; border-radius: 8px; }
+    .nav-brand span { font-size: 15px; font-weight: 700; letter-spacing: -0.2px; }
+    .nav-links { display: flex; gap: 2px; list-style: none; }
+    .nav-links a {
+      display: block; padding: 6px 13px; border-radius: 20px;
+      font-size: 13.5px; font-weight: 500; color: var(--gray600);
+      text-decoration: none; transition: all 0.18s;
+    }
+    .nav-links a:hover, .nav-links a.active { color: var(--n900); background: var(--n100); }
+
+    .hero {
+      background: linear-gradient(170deg, #1B1420 0%, #2B1E31 65%, #3D2A3C 100%);
+      padding: 72px 24px 80px; text-align: center;
+      position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse at 50% 12%, rgba(242,181,107,0.26) 0%, transparent 55%),
+        radial-gradient(ellipse at 85% 90%, rgba(242,181,107,0.10) 0%, transparent 50%);
+      pointer-events: none;
+    }
+    .hero-inner { position: relative; z-index: 1; }
+    .app-icon {
+      width: 100px; height: 100px; border-radius: 24px;
+      display: block; margin: 0 auto 22px; object-fit: cover;
+      box-shadow: 0 24px 64px rgba(0,0,0,0.4), 0 0 0 3px rgba(255,255,255,0.14);
+    }
+    .hero h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(30px, 5.5vw, 52px);
+      font-weight: 700; color: var(--pearl);
+      letter-spacing: -1.4px; line-height: 1.12; margin-bottom: 14px;
+    }
+    .hero-sub { font-size: 16px; color: rgba(255,255,255,0.92); max-width: 520px; margin: 0 auto 28px; line-height: 1.6; }
+    .store-pill {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2);
+      color: rgba(255,255,255,0.85);
+      padding: 9px 18px; border-radius: 24px;
+      font-size: 13px; font-weight: 500;
+    }
+
+    .features-strip { background: var(--n50); border-bottom: 1px solid var(--n100); padding: 28px 24px; }
+    .features-list { display: flex; gap: 10px; max-width: 860px; margin: 0 auto; flex-wrap: wrap; justify-content: center; }
+    .feature-chip {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--white); border: 1px solid var(--n300); border-radius: 20px;
+      padding: 7px 14px; font-size: 13px; font-weight: 500; color: var(--n700); white-space: nowrap;
+    }
+    .feature-chip::before { content: '●'; color: var(--accent); font-size: 9px; }
+
+    .content-wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+    section[id] { scroll-margin-top: 58px; }
+    .section { padding: 76px 0; border-bottom: 1px solid var(--n100); }
+    .section-tag {
+      display: inline-block; font-size: 10.5px; font-weight: 700;
+      letter-spacing: 2.2px; text-transform: uppercase;
+      color: var(--n500); background: var(--n50); border: 1px solid var(--n300);
+      padding: 5px 12px; border-radius: 20px; margin-bottom: 14px;
+    }
+    .section h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(26px, 4vw, 38px);
+      font-weight: 700; color: var(--n900);
+      letter-spacing: -0.8px; line-height: 1.2; margin-bottom: 8px;
+    }
+    .section-lead { font-size: 16px; color: var(--gray600); line-height: 1.7; margin-bottom: 40px; }
+
+    .faq { display: flex; flex-direction: column; }
+    .faq-item { border-bottom: 1px solid var(--n100); }
+    .faq-item:first-child { border-top: 1px solid var(--n100); }
+    .faq-btn {
+      width: 100%; text-align: left; background: none; border: none;
+      padding: 20px 0; cursor: pointer;
+      display: flex; justify-content: space-between; align-items: center; gap: 16px;
+      font-size: 15.5px; font-weight: 600; color: var(--n900); font-family: inherit;
+    }
+    .faq-btn:hover { color: var(--n700); }
+    .faq-icon { flex-shrink: 0; width: 22px; height: 22px; display: flex; align-items: center; justify-content: center; color: var(--n500); transition: transform 0.25s ease; }
+    .faq-item.open .faq-icon { transform: rotate(180deg); }
+    .faq-body { max-height: 0; overflow: hidden; transition: max-height 0.35s ease; }
+    .faq-item.open .faq-body { max-height: 900px; }
+    .faq-body p, .faq-body li { font-size: 14.5px; color: var(--gray600); line-height: 1.75; }
+    .faq-body p { padding-bottom: 14px; }
+    .faq-body ul { padding: 0 0 16px 20px; }
+    .faq-body a { color: var(--n700); }
+
+    .contact-card {
+      margin-top: 52px;
+      background: linear-gradient(140deg, #1B1420 0%, #3D2A3C 100%);
+      border-radius: 28px; padding: 44px 40px; text-align: center;
+    }
+    .contact-card h3 { font-family: Georgia, "Times New Roman", serif; font-size: 22px; font-weight: 700; color: var(--white); margin-bottom: 8px; }
+    .contact-card p { font-size: 15px; color: rgba(255,255,255,0.9); margin-bottom: 26px; }
+    .contact-btn {
+      display: inline-block; background: var(--accent); color: var(--n900);
+      padding: 12px 30px; border-radius: 25px; font-size: 15px; font-weight: 600;
+      text-decoration: none; box-shadow: 0 6px 24px rgba(0,0,0,0.22);
+    }
+
+    .legal-date { display: inline-block; font-size: 12.5px; color: var(--gray400); background: var(--gray100); padding: 4px 12px; border-radius: 12px; margin-bottom: 36px; }
+    .legal-block { margin-bottom: 32px; }
+    .legal-block h3 { font-size: 16px; font-weight: 700; color: var(--n900); margin-bottom: 10px; }
+    .legal-block p, .legal-block li { font-size: 14.5px; color: var(--gray600); line-height: 1.8; }
+    .legal-block p + p { margin-top: 10px; }
+    .legal-block ul { padding-left: 20px; margin-top: 8px; }
+    .legal-block a { color: var(--n700); }
+
+    .faq-item.tall.open .faq-body { max-height: 6000px; }
+    .faq-body h4 { font-size: 14.5px; color: var(--n900); margin: 6px 0 8px; }
+    .faq-body table { width: 100%; border-collapse: collapse; margin: 4px 0 16px; font-size: 13.5px; }
+    .faq-body th, .faq-body td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--n100); vertical-align: top; color: var(--gray600); }
+    .faq-body th { color: var(--n900); }
+    .faq-body code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12.5px; background: var(--n50); padding: 1px 5px; border-radius: 4px; word-break: break-all; }
+    .faq-body pre { background: var(--n50); border: 1px solid var(--n100); border-radius: 10px; padding: 14px 16px; overflow-x: auto; margin: 0 0 16px; }
+    .faq-body pre code { background: none; padding: 0; word-break: normal; font-size: 12.5px; line-height: 1.6; color: var(--text); }
+    .table-wrap { overflow-x: auto; }
+
+    footer { background: var(--n950); padding: 44px 24px; text-align: center; }
+    .footer-nav { display: flex; justify-content: center; gap: 6px; margin-bottom: 18px; flex-wrap: wrap; }
+    .footer-nav a { font-size: 13px; color: var(--n300); opacity: 0.75; text-decoration: none; padding: 4px 10px; }
+    .footer-nav a:hover { opacity: 1; }
+    .footer-copy { font-size: 12.5px; color: rgba(255,255,255,0.55); }
+    .footer-back { display: inline-block; margin-top: 12px; font-size: 12.5px; color: var(--n300); opacity: 0.6; text-decoration: none; }
+
+    @media (max-width: 640px) {
+      .nav-links { display: none; }
+      .hero { padding: 56px 20px 64px; }
+      .section { padding: 56px 0; }
+      .contact-card { padding: 32px 24px; }
+      .features-list { justify-content: center; }
+    }
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="nav-brand">
+      <img src="icon.png" alt="">
+      <span>Milkwren</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#support">Support</a></li>
+      <li><a href="#privacy">Privacy Policy</a></li>
+      <li><a href="#terms">Terms of Use</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <img class="app-icon" src="icon.png" alt="Milkwren: Pumping &amp; Milk Stash app icon">
+    <h1>Milkwren: Pumping &amp; Milk Stash</h1>
+    <p class="hero-sub">A pumping log and milk-stash tracker for mothers who pump breast milk. Time your sessions, keep track of the milk in your fridge and freezer, and see storage guidelines for your country. No account, and your log stays on your device.</p>
+    <span class="store-pill">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+      Coming soon to the App Store
+    </span>
+  </div>
+</header>
+
+<div class="features-strip">
+  <div class="features-list">
+    <span class="feature-chip">Pumping session timer</span>
+    <span class="feature-chip">Pumping log</span>
+    <span class="feature-chip">Milk stash tracker</span>
+    <span class="feature-chip">Storage guidelines by country</span>
+    <span class="feature-chip">Editable limits</span>
+    <span class="feature-chip">Widgets and Live Activity</span>
+    <span class="feature-chip">Plan and reminders</span>
+    <span class="feature-chip">Article library</span>
+    <span class="feature-chip">Calm sounds</span>
+    <span class="feature-chip">Backup and export</span>
+    <span class="feature-chip">No account</span>
+    <span class="feature-chip">No ads, no tracking</span>
+  </div>
+</div>
+
+<section id="support">
+  <div class="content-wrap">
+    <div class="section">
+      <span class="section-tag">Help &amp; Support</span>
+      <h2>Frequently Asked Questions</h2>
+      <p class="section-lead">Answers to the questions we hear most about Milkwren: Pumping &amp; Milk Stash.</p>
+
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">Do I need an account?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>No. Milkwren has no account and no sign-in.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">What is free, and what does Milkwren Pro add?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>Logging sessions is free and not capped. The free version also includes up to 25 active items in your stash, up to 3 storage places, up to 3 reminders, a 7-day PDF summary, CSV import, and backup and restore.</p>
+            <p><strong>Milkwren Pro</strong> adds unlimited items and storage places, Brick containers, use-by alerts, longer trends, unlimited reminders and more goals and planners, reports for any date range, CSV export, more power-pumping patterns, and all articles, sounds and backgrounds.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">Is Milkwren Pro a subscription?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>No. It is a one-time purchase with no recurring charge, and it supports Family Sharing. Refunds are handled by Apple under its own policies.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">How do I restore my purchase?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>Open the <strong>You</strong> tab and tap <strong>Restore purchases</strong>. Use the same Apple Account that made the purchase. Restoring does not charge you again.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">Where is my data? Does it sync between devices?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>What you log is stored on your device. We cannot see it, and Milkwren does not sync it to iCloud or between devices. Your own iPhone or iPad backup (in iCloud or on a computer), if you have it switched on, can include app data; Apple handles that backup.</p>
+            <p>Deleting the app removes its data from the device. Make a backup file first if you want to keep it.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">How do I move to a new iPhone?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>Open <strong>You</strong>, then <strong>Your data</strong>, make a backup file and save it somewhere the new phone can reach. On the new phone, restore from that file. Restoring replaces what is in the app with the backup; a copy of the current data is saved first.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">Can I get my data out of the app?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>Yes. A backup file of everything you logged is free, and so is a 7-day PDF summary. CSV export and reports for other date ranges are part of Milkwren Pro. You decide where each file goes.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">How do the storage limits work?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>Milkwren shows use-by windows from the guideline you choose, based on figures published by national health services (the U.S. profile also uses guidance from professional medical bodies). Countries without their own profile get the U.S. figures, labelled as a fallback. You can change the limits, or set your own date for a single item.</p>
+            <p>A guideline window is general information. It does not tell you that a particular bag of milk is safe.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">Is Milkwren medical advice?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>No. Milkwren is a log that also gives general information from public health sources. It is not medical advice and does not diagnose or treat anything. Talk to your doctor, midwife or lactation consultant about your own or your baby&rsquo;s health.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">I am not getting reminders.
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>Reminders are local notifications scheduled on your device. Check that notifications are allowed for Milkwren in the Settings app, and check your Focus and quiet-hours settings. Delivery is controlled by iOS and cannot be guaranteed.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <h3>Still need help?</h3>
+        <p>Please say which iPhone or iPad you use, the iOS version and what happened. We usually reply within 24&ndash;48 hours.</p>
+        <a href="mailto:pals_green.1m@icloud.com?subject=Milkwren%20Support" class="contact-btn">Email Support</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="privacy" style="background: var(--pearl);">
+  <div class="content-wrap">
+    <div class="section">
+      <span class="section-tag">Legal</span>
+      <h2>Privacy Policy</h2>
+      <span class="legal-date">Last updated: December 2026</span>
+
+      <div class="legal-block">
+        <h3>In short</h3>
+        <p>No account. No ads. No analytics or tracking. No third-party SDKs. What you log stays on your device: the app does not send it to us, we run no server for it, and we cannot see it.</p>
+      </div>
+      <div class="legal-block">
+        <h3>What stays on your device</h3>
+        <p>Pumping sessions, feeds, your milk stash, your plan, goals and reminders, your settings, and any baby details you choose to enter (such as a name, birth date or due date). Some of this is health-related. It is stored on your device only. Milkwren does not sync it to iCloud, and it does not read from or write to Apple Health.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Your device backup</h3>
+        <p>If you use iCloud Backup or back up your device to a computer, that backup can include Milkwren&rsquo;s data. This is Apple&rsquo;s backup under your own settings; we have no access to it.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Backups and exports you make</h3>
+        <p>Backup files, CSV files, PDF reports and anything else you share are created when you ask. You choose where they go (for example Files, iCloud Drive, email or your lactation consultant). Once a file leaves the app it is in your care and that of the service you chose; we do not receive it unless you send it to us. A CSV or backup file you import is read on your device.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Notifications, widgets and Siri</h3>
+        <p>Reminders and alerts are local notifications scheduled on your device, not sent from a server. Widgets, Live Activities and notifications can show information on your Lock Screen; you can control that in iOS. If you use Siri or Shortcuts with Milkwren, Apple processes the request under its own privacy policy.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Purchases</h3>
+        <p>Milkwren Pro is bought through Apple. Apple processes the payment and we receive no payment card details. Apple gives the app the purchase status so it can unlock Pro, including through Family Sharing.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Permissions</h3>
+        <p>Milkwren does not ask for access to the camera, microphone, location, contacts, photo library or Apple Health.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Links to websites</h3>
+        <p>Articles link to their sources, and the app links to this support site (hosted on GitHub Pages). When you open a link, that website receives the usual technical information a browser sends, such as your IP address, under its own privacy policy.</p>
+      </div>
+      <div class="legal-block">
+        <h3>When you contact us</h3>
+        <p>If you send feedback or email us, we receive your email address and what you write. Feedback started in the app is pre-filled with the app version, device model, iOS version and app language; you can edit or delete that text before sending. We use it only to answer you and fix problems, and keep it only as long as needed for that.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Retention and deleting your data</h3>
+        <p>You can edit or delete entries in the app, and deleting the app removes its data from the device. Backup files you saved elsewhere, and device backups, are deleted where you keep them. We hold no copy of your log, so there is nothing for us to delete. To have an email you sent us deleted, write to us.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Your rights</h3>
+        <p>Depending on where you live (for example under the GDPR in the EEA and UK, or the CCPA/CPRA in California), you have rights over your personal information. The only personal information we can hold is what you email us; ask us to access, correct or delete it. We do not sell or share personal information. You may also complain to your local data protection authority.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Changes to this policy</h3>
+        <p>If we change this policy, we will update this page and its date.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Contact</h3>
+        <p>Questions about privacy? Email <a href="mailto:pals_green.1m@icloud.com">pals_green.1m@icloud.com</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="terms">
+  <div class="content-wrap">
+    <div class="section">
+      <span class="section-tag">Legal</span>
+      <h2>Terms of Use</h2>
+      <span class="legal-date">Last updated: December 2026</span>
+
+      <div class="legal-block">
+        <h3>Using Milkwren</h3>
+        <p>By using Milkwren: Pumping &amp; Milk Stash you agree to these terms. If you do not agree, please do not use the app.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Health information</h3>
+        <p>Milkwren is a log that also gives general information from public health sources. It is not medical advice, does not diagnose or treat anything, and does not replace a doctor, midwife or lactation consultant. Talk to them about your own and your baby&rsquo;s health.</p><p>Use-by windows are general guidance and cannot tell whether a particular container of milk is safe. You can change the limits; limits and dates you set are your own choice. Reminders and alerts may be delayed or not delivered, so do not rely on them alone.</p>
+      </div>
+      <div class="legal-block">
+        <h3>In-app purchase</h3>
+        <p>Milkwren offers one optional purchase: <strong>Milkwren Pro</strong>, a one-time unlock. It is not a subscription and has no recurring charge. Family Sharing is supported.</p><p>Payment is charged to your Apple Account when you confirm, at the price shown in the app and the App Store for your region. Refunds are handled by Apple under its policies. You can restore the purchase at any time from the <strong>You</strong> tab.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Your data</h3>
+        <p>Your data is stored on your device. Deleting the app deletes it. We cannot recover entries we never hold, so keep your own backup files if you need them. We are not liable for data lost through device loss, deletion or failure.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Acceptable use</h3>
+        <p>Use Milkwren only for lawful, personal use. Do not copy, reverse-engineer or redistribute the app or its content, or interfere with the App Store&rsquo;s purchase systems.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Intellectual property</h3>
+        <p>The app, its artwork, sounds and design belong to the developer or its licensors. You receive a personal, non-exclusive, non-transferable licence to use the app on your Apple devices, as Apple&rsquo;s terms and Family Sharing allow.</p>
+      </div>
+      <div class="legal-block">
+        <h3>No warranty</h3>
+        <p>The app is provided &ldquo;as is&rdquo; without warranties of any kind. To the extent permitted by law, we are not liable for any indirect or consequential damages, or for lost data or spoiled milk, arising from use of the app. Nothing in these terms limits rights you have under consumer law.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Apple&rsquo;s standard terms</h3>
+        <p>Your use of the app is also governed by Apple&rsquo;s <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Licensed Application End User License Agreement (EULA)</a>. Apple is not responsible for the app or its content.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Changes</h3>
+        <p>We may update these terms. Continued use after an update means you accept the new terms.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Contact</h3>
+        <p>Questions? Email <a href="mailto:pals_green.1m@icloud.com">pals_green.1m@icloud.com</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-nav">
+    <a href="#support">Support</a>
+    <a href="#privacy">Privacy Policy</a>
+    <a href="#terms">Terms of Use</a>
+    <a href="mailto:pals_green.1m@icloud.com">pals_green.1m@icloud.com</a>
+  </div>
+  <p class="footer-copy">&copy; 2026 Milkwren. All rights reserved.</p>
+  <a href="../../" class="footer-back">&larr; All apps</a>
+</footer>
+
+<script>
+  document.querySelectorAll('.faq-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(i => {
+        i.classList.remove('open');
+        i.querySelector('.faq-btn').setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(a => a.classList.remove('active'));
+        const active = document.querySelector(`.nav-links a[href="#${entry.target.id}"]`);
+        if (active) active.classList.add('active');
+      }
+    });
+  }, { rootMargin: '-40% 0px -55% 0px' });
+  sections.forEach(s => observer.observe(s));
+</script>
+
+</body>
+</html>
