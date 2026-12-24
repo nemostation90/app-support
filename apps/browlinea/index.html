@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Browlinea: Brow Mapping &amp; PMU — Support</title>
+  <meta name="description" content="Support and Privacy Policy for Browlinea: Brow Mapping &amp; PMU, a consultation tool for permanent makeup artists on iPhone and iPad. No account, no server, no ads, no tracking. Photos and signatures stay on your device.">  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --n950: #1B1420;
+      --n900: #1B1420;
+      --n700: #6B3F63;
+      --n500: #8A5418;
+      --n300: #E6D9D6;
+      --n100: #EAE1DF;
+      --n50:  #F5F1F0;
+      --accent: #F2B56B;
+      --pearl: #F5F1F0;
+      --white: #FFFFFF;
+      --gray100: #F3F4F6;
+      --gray400: #6B6470;
+      --gray600: #4F4756;
+      --text: #1B1420;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(255,255,255,0.93);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--n100);
+    }
+    .nav-inner {
+      max-width: 860px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 58px; padding: 0 24px; gap: 16px;
+    }
+    .nav-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--n900); }
+    .nav-brand img { width: 30px; height: 30px; border-radius: 8px; }
+    .nav-brand span { font-size: 15px; font-weight: 700; letter-spacing: -0.2px; }
+    .nav-links { display: flex; gap: 2px; list-style: none; }
+    .nav-links a {
+      display: block; padding: 6px 13px; border-radius: 20px;
+      font-size: 13.5px; font-weight: 500; color: var(--gray600);
+      text-decoration: none; transition: all 0.18s;
+    }
+    .nav-links a:hover, .nav-links a.active { color: var(--n900); background: var(--n100); }
+
+    .hero {
+      background: linear-gradient(170deg, #1B1420 0%, #2B1E31 65%, #3D2A3C 100%);
+      padding: 72px 24px 80px; text-align: center;
+      position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse at 50% 12%, rgba(242,181,107,0.26) 0%, transparent 55%),
+        radial-gradient(ellipse at 85% 90%, rgba(242,181,107,0.10) 0%, transparent 50%);
+      pointer-events: none;
+    }
+    .hero-inner { position: relative; z-index: 1; }
+    .app-icon {
+      width: 100px; height: 100px; border-radius: 24px;
+      display: block; margin: 0 auto 22px; object-fit: cover;
+      box-shadow: 0 24px 64px rgba(0,0,0,0.4), 0 0 0 3px rgba(255,255,255,0.14);
+    }
+    .hero h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(30px, 5.5vw, 52px);
+      font-weight: 700; color: var(--pearl);
+      letter-spacing: -1.4px; line-height: 1.12; margin-bottom: 14px;
+    }
+    .hero-sub { font-size: 16px; color: rgba(255,255,255,0.92); max-width: 520px; margin: 0 auto 28px; line-height: 1.6; }
+    .store-pill {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2);
+      color: rgba(255,255,255,0.85);
+      padding: 9px 18px; border-radius: 24px;
+      font-size: 13px; font-weight: 500;
+    }
+
+    .features-strip { background: var(--n50); border-bottom: 1px solid var(--n100); padding: 28px 24px; }
+    .features-list { display: flex; gap: 10px; max-width: 860px; margin: 0 auto; flex-wrap: wrap; justify-content: center; }
+    .feature-chip {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--white); border: 1px solid var(--n300); border-radius: 20px;
+      padding: 7px 14px; font-size: 13px; font-weight: 500; color: var(--n700); white-space: nowrap;
+    }
+    .feature-chip::before { content: '●'; color: var(--accent); font-size: 9px; }
+
+    .content-wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+    section[id] { scroll-margin-top: 58px; }
+    .section { padding: 76px 0; border-bottom: 1px solid var(--n100); }
+    .section-tag {
+      display: inline-block; font-size: 10.5px; font-weight: 700;
+      letter-spacing: 2.2px; text-transform: uppercase;
+      color: var(--n500); background: var(--n50); border: 1px solid var(--n300);
+      padding: 5px 12px; border-radius: 20px; margin-bottom: 14px;
+    }
+    .section h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(26px, 4vw, 38px);
+      font-weight: 700; color: var(--n900);
+      letter-spacing: -0.8px; line-height: 1.2; margin-bottom: 8px;
+    }
+    .section-lead { font-size: 16px; color: var(--gray600); line-height: 1.7; margin-bottom: 40px; }
+
+    .faq { display: flex; flex-direction: column; }
+    .faq-item { border-bottom: 1px solid var(--n100); }
+    .faq-item:first-child { border-top: 1px solid var(--n100); }
+    .faq-btn {
+      width: 100%; text-align: left; background: none; border: none;
+      padding: 20px 0; cursor: pointer;
+      display: flex; justify-content: space-between; align-items: center; gap: 16px;
+      font-size: 15.5px; font-weight: 600; color: var(--n900); font-family: inherit;
+    }
+    .faq-btn:hover { color: var(--n700); }
+    .faq-icon { flex-shrink: 0; width: 22px; height: 22px; display: flex; align-items: center; justify-content: center; color: var(--n500); transition: transform 0.25s ease; }
+    .faq-item.open .faq-icon { transform: rotate(180deg); }
+    .faq-body { max-height: 0; overflow: hidden; transition: max-height 0.35s ease; }
+    .faq-item.open .faq-body { max-height: 900px; }
+    .faq-body p, .faq-body li { font-size: 14.5px; color: var(--gray600); line-height: 1.75; }
+    .faq-body p { padding-bottom: 14px; }
+    .faq-body ul { padding: 0 0 16px 20px; }
+    .faq-body a { color: var(--n700); }
+
+    .contact-card {
+      margin-top: 52px;
+      background: linear-gradient(140deg, #1B1420 0%, #3D2A3C 100%);
+      border-radius: 28px; padding: 44px 40px; text-align: center;
+    }
+    .contact-card h3 { font-family: Georgia, "Times New Roman", serif; font-size: 22px; font-weight: 700; color: var(--white); margin-bottom: 8px; }
+    .contact-card p { font-size: 15px; color: rgba(255,255,255,0.9); margin-bottom: 26px; }
+    .contact-btn {
+      display: inline-block; background: var(--accent); color: var(--n900);
+      padding: 12px 30px; border-radius: 25px; font-size: 15px; font-weight: 600;
+      text-decoration: none; box-shadow: 0 6px 24px rgba(0,0,0,0.22);
+    }
+
+    .legal-date { display: inline-block; font-size: 12.5px; color: var(--gray400); background: var(--gray100); padding: 4px 12px; border-radius: 12px; margin-bottom: 36px; }
+    .legal-block { margin-bottom: 32px; }
+    .legal-block h3 { font-size: 16px; font-weight: 700; color: var(--n900); margin-bottom: 10px; }
+    .legal-block p, .legal-block li { font-size: 14.5px; color: var(--gray600); line-height: 1.8; }
+    .legal-block p + p { margin-top: 10px; }
+    .legal-block ul { padding-left: 20px; margin-top: 8px; }
+    .legal-block a { color: var(--n700); }
+
+    .faq-item.tall.open .faq-body { max-height: 6000px; }
+    .faq-body h4 { font-size: 14.5px; color: var(--n900); margin: 6px 0 8px; }
+    .faq-body table { width: 100%; border-collapse: collapse; margin: 4px 0 16px; font-size: 13.5px; }
+    .faq-body th, .faq-body td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--n100); vertical-align: top; color: var(--gray600); }
+    .faq-body th { color: var(--n900); }
+    .faq-body code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12.5px; background: var(--n50); padding: 1px 5px; border-radius: 4px; word-break: break-all; }
+    .faq-body pre { background: var(--n50); border: 1px solid var(--n100); border-radius: 10px; padding: 14px 16px; overflow-x: auto; margin: 0 0 16px; }
+    .faq-body pre code { background: none; padding: 0; word-break: normal; font-size: 12.5px; line-height: 1.6; color: var(--text); }
+    .table-wrap { overflow-x: auto; }
+
+    footer { background: var(--n950); padding: 44px 24px; text-align: center; }
+    .footer-nav { display: flex; justify-content: center; gap: 6px; margin-bottom: 18px; flex-wrap: wrap; }
+    .footer-nav a { font-size: 13px; color: var(--n300); opacity: 0.75; text-decoration: none; padding: 4px 10px; }
+    .footer-nav a:hover { opacity: 1; }
+    .footer-copy { font-size: 12.5px; color: rgba(255,255,255,0.55); }
+    .footer-back { display: inline-block; margin-top: 12px; font-size: 12.5px; color: var(--n300); opacity: 0.6; text-decoration: none; }
+
+    @media (max-width: 640px) {
+      .nav-links { display: none; }
+      .hero { padding: 56px 20px 64px; }
+      .section { padding: 56px 0; }
+      .contact-card { padding: 32px 24px; }
+      .features-list { justify-content: center; }
+    }
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="nav-brand">
+      <span>Browlinea</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#support">Support</a></li>
+      <li><a href="#privacy">Privacy Policy</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <h1>Browlinea: Brow Mapping &amp; PMU</h1>
+    <p class="hero-sub">A consultation tool for permanent makeup artists. Show your client her new brows on her own photo before the first stroke, then get the design agreed and signed. No account, and the photos stay on your device.</p>
+  </div>
+</header>
+
+<div class="features-strip">
+  <div class="features-list">
+    <span class="feature-chip">Hair-stroke drawing</span>
+    <span class="feature-chip">Apple Pencil</span>
+    <span class="feature-chip">Microblading, powder, ombré, combination</span>
+    <span class="feature-chip">Lip blush and lash line</span>
+    <span class="feature-chip">Healed and years-later views</span>
+    <span class="feature-chip">Client records and consent</span>
+    <span class="feature-chip">Signed PDF</span>
+    <span class="feature-chip">Nine languages</span>
+    <span class="feature-chip">No account</span>
+    <span class="feature-chip">No ads, no tracking</span>
+  </div>
+</div>
+
+<section id="support">
+  <div class="content-wrap">
+    <div class="section">
+      <span class="section-tag">Help &amp; Support</span>
+      <h2>Frequently Asked Questions</h2>
+      <p class="section-lead">Answers to the questions we hear most about Browlinea: Brow Mapping &amp; PMU.</p>
+
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">Do I need an account?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>No. Browlinea has no account and no sign-in, and it does not upload your photos or client records to a server.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">What is free, and what does Pro add?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>The free version includes ready mapping templates (view only), before and after on screen, ten brow shapes, the healed view with microblading and powder, three clients, and square picture export with a small &ldquo;Made with Browlinea&rdquo; line.</p>
+            <p><strong>Browlinea Pro</strong> adds all 36 brow shapes, all brow techniques and all three views (Today, Healed, Years later), drawing by hand, covering her own brows, lips and eyes, unlimited clients, consent forms, signed design records, 4:5 and 9:16 export, film, and your own logo.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">How does the Pro subscription work?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>Pro is available as a monthly subscription at $4.99, a yearly subscription at $34.99 with a 7-day free trial, or a lifetime purchase at $89.99 paid once. Prices are shown in your local currency on the App Store.</p>
+            <p>Monthly and yearly subscriptions renew automatically. Payment is charged to your Apple Account when you confirm the purchase, and the account is charged for each renewal within 24 hours before the period ends. To stop renewal, turn off auto-renewal at least 24 hours before the end of the current period. You manage or cancel the subscription in your Apple Account settings. Any unused part of a free trial is forfeited when you buy a subscription. The lifetime purchase does not renew.</p>
+            <p>Apple&rsquo;s standard terms apply: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Licensed Application End User License Agreement (EULA)</a>.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">How do I restore my purchase?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>Tap <strong>Restore purchases</strong> on the Pro screen or in Settings. Use the same Apple Account that made the purchase. Restoring does not charge you again.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">Where is my data? Does it sync between devices?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>Your client records, photos, drawings, consent answers and signatures are stored on the device you use. We cannot see them, and Browlinea does not sync them between devices.</p>
+            <p>Client records are not part of iCloud or computer backups. Make an encrypted backup file in the app and keep it safe.</p>
+            <p>Deleting the app, or losing the device without a backup file, loses the records. Make a backup file in the app before you delete the app or change phones.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">Which devices and which pencil does it support?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>Browlinea runs on iPhone and iPad. Apple Pencil works on iPad. Your finger works on both.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">Is it medical advice?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>No. Browlinea is a tool for professional artists. Every preview is an illustration for the consultation. Healed results vary with skin, pigment and aftercare. The app does not diagnose, treat or advise on any health question.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-btn" aria-expanded="false">Which languages are available?
+            <span class="faq-icon"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+          <div class="faq-body">
+            <p>The app is available in nine languages: English, German, Spanish, French, Italian, Polish, Portuguese (Brazil), Russian and Vietnamese. You choose the language when you first open the app and can change it in Settings.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <h3>Still need help?</h3>
+        <p>Please say which iPhone or iPad you use, the iOS version and what happened.</p>
+        <a href="mailto:pals_green.1m@icloud.com?subject=Browlinea%20Support" class="contact-btn">Email Support</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="privacy" style="background: var(--pearl);">
+  <div class="content-wrap">
+    <div class="section">
+      <span class="section-tag">Legal</span>
+      <h2>Privacy Policy</h2>
+      <span class="legal-date">Last updated: December 2026</span>
+
+      <div class="legal-block">
+        <h3>In short</h3>
+        <p>No account. No server. No ads, no analytics and no tracking. Your photos, health answers and signatures stay on your device. We do not receive them, and we cannot see them.</p>
+      </div>
+      <div class="legal-block">
+        <h3>What stays on your device</h3>
+        <p>Client records, the photos you take or import, your drawings and designs, consent and health answers, signatures, the PDF files you create, and your settings. Health answers and signatures are stored on your device only. Browlinea does not sync them to a server or between devices.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Face photos</h3>
+        <p>Face points are used to place guides and designs on your photo and to frame pictures. They are saved on your device with the design. They are not used to recognise or identify anyone, and the app does not send the photo anywhere.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Your device backup</h3>
+        <p>Client records are not included in iCloud Backup or in backups to a computer. To keep a copy, make an encrypted backup file in the app and store it safely yourself. The app does not send it anywhere.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Exports you make</h3>
+        <p>Images, PDF files and anything else you share are created when you ask. You choose where they go, for example Files, Photos, email or a messaging app. Once a file leaves the app, it is in your care and that of the service you chose. We do not receive it.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Purchases</h3>
+        <p>Browlinea Pro is bought through Apple. Apple processes the payment, and we receive no payment card details. Apple tells the app whether Pro is unlocked.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Permissions</h3>
+        <p>Browlinea asks for the camera and the photo library only when you use them, to take or import a client photo. It can save a picture to your photo library when you ask, and can use Face ID to open your client records. It does not ask for your location, contacts or microphone.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Links to websites</h3>
+        <p>The app links to this support site (hosted on GitHub Pages) and to Apple&rsquo;s standard terms. When you open a link, that website receives the usual technical information a browser sends, such as your IP address, under its own privacy policy.</p>
+      </div>
+      <div class="legal-block">
+        <h3>When you contact us</h3>
+        <p>If you email us or send feedback, we receive your email address and what you write. We use it only to answer you and fix problems, and keep it only as long as needed for that.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Deleting your data</h3>
+        <p>You can edit or delete clients and records in the app, and deleting the app removes its records from the device. Without a backup file made in the app, they cannot be recovered. Files you saved elsewhere are deleted where you keep them. We hold no copy of your records, so there is nothing for us to delete.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Your rights</h3>
+        <p>Depending on where you live (for example under the GDPR in the EEA and UK, or the CCPA/CPRA in California), you have rights over your personal information. The only personal information we can hold is what you email us. You can ask us to access, correct or delete it. We do not sell or share personal information. You may also complain to your local data protection authority.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Changes to this policy</h3>
+        <p>If we change this policy, we will update this page and its date.</p>
+      </div>
+      <div class="legal-block">
+        <h3>Contact</h3>
+        <p>Questions about privacy? Email <a href="mailto:pals_green.1m@icloud.com">pals_green.1m@icloud.com</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-nav">
+    <a href="#support">Support</a>
+    <a href="#privacy">Privacy Policy</a>
+    <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use (Apple EULA)</a>
+    <a href="mailto:pals_green.1m@icloud.com">pals_green.1m@icloud.com</a>
+  </div>
+  <p class="footer-copy">&copy; 2026 Browlinea. All rights reserved.</p>
+  <a href="../../" class="footer-back">&larr; All apps</a>
+</footer>
+
+<script>
+  document.querySelectorAll('.faq-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(i => {
+        i.classList.remove('open');
+        i.querySelector('.faq-btn').setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(a => a.classList.remove('active'));
+        const active = document.querySelector(`.nav-links a[href="#${entry.target.id}"]`);
+        if (active) active.classList.add('active');
+      }
+    });
+  }, { rootMargin: '-40% 0px -55% 0px' });
+  sections.forEach(s => observer.observe(s));
+</script>
+
+</body>
+</html>
